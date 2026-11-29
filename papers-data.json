@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T09:47:20.903Z",
-  "count": 502,
+  "lastUpdated": "2026-11-29T09:49:02.783Z",
+  "count": 501,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -5011,16 +5011,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We introduce a simple measure of informed trading risk, , the residual to liquidity quote‐improvement‐to‐deterioration ratio times . When facing with increased informed trading risk, liquidity providers compete less to provide liquidity, reducing their undercutting activity. Reductions in undercutting leave footprints in trade and quote data that are captured by . Unlike prior measures,  is easy to construct, can be computed intraday, and is orthogonal to liquidity. The  measure outperforms prominent existing alternatives in reflecting the extent of information asymmetry before earnings announcements, predicting unscheduled press releases, and identifying informed trading spillovers around them.</jats:p>",
       "doi": "10.1111/jofi.70047",
       "url": "https://doi.org/10.1111/jofi.70047"
-    },
-    {
-      "title": "Business, Liquidity, and Information Cycles",
-      "authors": "Gorkem Bostanci, Guillermo Ordoñez",
-      "journal": "Quarterly Journal of Economics",
-      "field": "Economics",
-      "date": "2026-05-29",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Stock markets play a dual role: they provide information about firms’ fundamentals, which improves resource allocations, and they provide liquidity. We propose a setting in which these two roles interact: if stocks are used more intensively for liquidity, then prices reveal less information about fundamentals. We structurally estimate stock price informativeness for several countries and show that it declines when alternative liquidity sources, such as banks, are in distress. To study the real effects of this mechanism, we devise a strategy to integrate our stock-trading module into a dynamic general equilibrium model with heterogeneous firms. We calibrate the model to the United States and simulate recessions with and without banking distress. In a standalone recession, prices become more informative and allocation improves, mitigating output losses by 4.4%. If the recession coincides with banking distress, agents rely more on stock markets to obtain liquidity, prices become less informative, and allocation deteriorates, magnifying output losses by 22%.</jats:p>",
-      "doi": "10.1093/qje/qjag029",
-      "url": "https://doi.org/10.1093/qje/qjag029"
     }
   ]
 }
