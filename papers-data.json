@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T18:35:07.254Z",
-  "count": 491,
+  "lastUpdated": "2026-12-02T23:52:26.184Z",
+  "count": 483,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -81,6 +81,26 @@
       "abstract": "",
       "doi": "10.1016/j.jfineco.2026.104413",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104413"
+    },
+    {
+      "title": "Corporate bond flipping",
+      "authors": "Stanislava Nikolova, Liying Wang",
+      "journal": "Journal of Financial Economics",
+      "field": "Finance",
+      "date": "2027-01-01",
+      "abstract": "",
+      "doi": "10.1016/j.jfineco.2026.104414",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104414"
+    },
+    {
+      "title": "Market power in small business lending: A two-dimensional bunching approach",
+      "authors": "Natalie Cox, Ernest Liu, Daniel Morrison, Sergio A. Cristovao Nascimento",
+      "journal": "Journal of Financial Economics",
+      "field": "Finance",
+      "date": "2027-01-01",
+      "abstract": "",
+      "doi": "10.1016/j.jfineco.2026.104416",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104416"
     },
     {
       "title": "Political Voice and (Mortgage) Market Participation: Evidence from the dilution of Voting Rights Act",
@@ -181,6 +201,16 @@
       "abstract": "",
       "doi": "10.1016/j.jfineco.2026.104401",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104401"
+    },
+    {
+      "title": "Alternative Data and Internal Forecasting: Nighttime Satellite Imagery and Management Forecast Errors for International Operations",
+      "authors": "Pu Gu, Lian Fen Lee, Alvis Lo",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101970",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101970"
     },
     {
       "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
@@ -961,6 +991,16 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Although the prevalence of losses has been increasing over the years, little is known about how managerial decisions lead to reversing losses back to profits. We find cost elasticity choices, implied by operating actions made in advance, significantly increase the likelihood of loss reversal. We show loss firms with high cost elasticity exhibit significantly higher long-term survival rates and are therefore less likely to exercise the abandonment option than loss firms with low cost elasticity. The contributions are twofold. First, the findings shed light on a mechanism underlying loss reversal. We extend the loss literature by promoting the understanding of how ex ante cost elasticity choices affect the likelihood of loss reversal. Second, the findings enrich the cost accounting literature by demonstrating a unique performance implication of a cost elasticity choice.</jats:p>\n                  <jats:p>Data Availability: The data used in this study are obtained from third-party subscription databases, Compustat and CRSP, as described in the text.</jats:p>\n                  <jats:p>JEL Classifications: M41.</jats:p>",
       "doi": "10.2308/tar-2024-0581",
       "url": "https://doi.org/10.2308/tar-2024-0581"
+    },
+    {
+      "title": "Performance targets, bonus plan convexity, and CEO incentives",
+      "authors": "Sunyoung Kim, Michal Matějka, Jongwon Park, An Qian",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101960",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101960"
     },
     {
       "title": "A Theory of Redistribution and Public Good Provision under Nondemocracy",
@@ -4791,126 +4831,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We develop a dynamic theory of “Partial Equilibrium Thinking” (PET), which micro-founds time-varying return extrapolation: extrapolative beliefs are present at all times, but only sometimes manifest themselves in explosive ways. We formalize the distinction between normal times shocks and “displacement shocks,” and study their interaction with extrapolative beliefs. In normal times, PET generates constant extrapolation and momentum. After a displacement shock that increases uncertainty, PET leads to stronger and time-varying extrapolation, triggering bubbles and endogenous crashes. Our theory sheds light on both market dynamics in normal times and Kindleberger’s narrative of bubbles within a unified framework.</jats:p>",
       "doi": "10.1093/rfs/hhag053",
       "url": "https://doi.org/10.1093/rfs/hhag053"
-    },
-    {
-      "title": "The Real Effect of Sociopolitical Racial/Ethnic Animus: Mutual Fund Manager Performance during AAPI Hate",
-      "authors": "Vikas Agarwal, Wei Jiang, Yuchen Luo, Hong Zou",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-02",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>During the 2020–2021 “AAPI Hate,” mutual funds led by female managers perceived as East Asian underperformed relative to other female managers. This effect is stronger in states with higher anti-Asian animus, among more actively managed funds, and when these managers hold sole or senior roles. Factors concurrent with COVID-19, including childcare challenges, concerns for overseas families, marketplace and workplace discrimination, and exposure to the Chinese economy, cannot explain the effect. Underperformance is traceable to poor stock picking due to impairments in generating private information. Racial-ethnic animosity, even outside workplace or marketplace, hinders productivity and decision-making in high-skill professions.</jats:p>",
-      "doi": "10.1093/rfs/hhag052",
-      "url": "https://doi.org/10.1093/rfs/hhag052"
-    },
-    {
-      "title": "Detecting Informed Trading Risk from Undercutting Activity",
-      "authors": "Yashar H. Barardehi, Peter Dixon, Qiyu Liu",
-      "journal": "Journal of Finance",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We introduce a simple measure of informed trading risk, , the residual to liquidity quote‐improvement‐to‐deterioration ratio times . When facing with increased informed trading risk, liquidity providers compete less to provide liquidity, reducing their undercutting activity. Reductions in undercutting leave footprints in trade and quote data that are captured by . Unlike prior measures,  is easy to construct, can be computed intraday, and is orthogonal to liquidity. The  measure outperforms prominent existing alternatives in reflecting the extent of information asymmetry before earnings announcements, predicting unscheduled press releases, and identifying informed trading spillovers around them.</jats:p>",
-      "doi": "10.1111/jofi.70047",
-      "url": "https://doi.org/10.1111/jofi.70047"
-    },
-    {
-      "title": "Cash Heterogeneity and the Payout Channel of Monetary Policy",
-      "authors": "Altan Pazarbaşi",
-      "journal": "Journal of Finance",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This paper provides novel empirical evidence that cash‐rich firms have higher equity payouts and higher stock prices in response to expansionary monetary policy surprises. Stock prices rise despite weak cash‐flow, investment, and credit responses to monetary policy. I rationalize the empirical evidence in a heterogeneous‐firm New Keynesian model where firms finance investment with cash and equity issuance. Monetary easing weakens precautionary cash demand, leading cash‐rich firms to optimally allocate excess funds to shareholders. Since payouts are procyclical, cash‐rich firms earn higher returns in expansionary periods. My findings highlight a payout channel through which monetary policy impacts asset prices.</jats:p>",
-      "doi": "10.1111/jofi.70059",
-      "url": "https://doi.org/10.1111/jofi.70059"
-    },
-    {
-      "title": "Face-to-face social interactions and local informational advantage",
-      "authors": "Robin Y. Lee",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104280",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104280"
-    },
-    {
-      "title": "Dual peer effects and cross-stock predictability",
-      "authors": "Doron Avramov, Shuyi Ge, Shaoran Li, Oliver Linton",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104274",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104274"
-    },
-    {
-      "title": "Market feedback: Evidence from the horse’s mouth",
-      "authors": "Itay Goldstein, Bibo Liu, Liyan Yang",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104255",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104255"
-    },
-    {
-      "title": "Did pandemic relief fraud inflate house prices?",
-      "authors": "John M. Griffin, Samuel Kruger, Prateek Mahajan",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104275",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104275"
-    },
-    {
-      "title": "Foundational processes and growth",
-      "authors": "Wing Wah Tham, Salomé Baslandze, Elvira Sojli, Leo Liu",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104276",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104276"
-    },
-    {
-      "title": "Past is prologue: Inference from the cross section of returns around an event",
-      "authors": "Jonathan B. Cohn, Travis L. Johnson, Zack Liu, Malcolm I. Wardlaw",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104278",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104278"
-    },
-    {
-      "title": "Operational shorting and ETF liquidity provision",
-      "authors": "Richard B. Evans, Rabih Moussawi, Michael S. Pagano, John Sedunov",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104241",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104241"
-    },
-    {
-      "title": "Cashless payment and financial inclusion",
-      "authors": "Shumiao Ouyang",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104277",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104277"
-    },
-    {
-      "title": "Patents that match your standards: Firm-level evidence on competition, innovation and growth",
-      "authors": "Antonin Bergeaud, Julia Schmidt, Riccardo Zago",
-      "journal": "Journal of Financial Economics",
-      "field": "Finance",
-      "date": "2026-06-01",
-      "abstract": "",
-      "doi": "10.1016/j.jfineco.2026.104281",
-      "url": "https://doi.org/10.1016/j.jfineco.2026.104281"
     }
   ]
 }
