@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T23:52:26.184Z",
-  "count": 483,
+  "lastUpdated": "2026-12-04T02:51:04.355Z",
+  "count": 481,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -4811,26 +4811,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the interplay between a “one person-one vote” political system and a “one share-one vote” corporate governance regime. If shareholders push firms for more prosocial policies, political backlash may arise, undoing these initiatives. If public policy is frictionless, shareholder democracy becomes irrelevant: the political system fully offsets shareholder influence. With public policy frictions, prosocial corporations can mitigate regulatory shortcomings and enhance corporate public goods provision. Nevertheless, shareholder democracy can hurt citizens due to the representation problem: it favors the preferences of the wealthy. Investor diversification, pass-through voting, and corporate greenwashing have important implications for these trade-offs of shareholder democracy.</jats:p>",
       "doi": "10.1093/rfs/hhag051",
       "url": "https://doi.org/10.1093/rfs/hhag051"
-    },
-    {
-      "title": "Thematic Concentration and Mutual Fund Performance",
-      "authors": "John (Jianqiu) Bai, Yuehua Tang, Chi Wan, H Zafer Yüksel",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-03",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This study examines whether mutual fund managers generate alpha through thematic investment strategies that select stocks poised to benefit from specific themes. Using textual analysis of 10-K filings, we identify stocks’ thematic exposures and construct each fund’s thematic concentration index (TCI) from its holdings. High-TCI funds significantly outperform, with a top-minus-bottom decile spread of 4.26% in annualized four-factor alpha. Managers’ thematic expertise is related to their undergraduate field of study. Outperformance arises from superior stock selection rather than theme-related timing, with an informational advantage on firm earnings, particularly in stocks exposed to themes related to managers’ undergraduate training.</jats:p>",
-      "doi": "10.1093/rfs/hhag021",
-      "url": "https://doi.org/10.1093/rfs/hhag021"
-    },
-    {
-      "title": "Partial Equilibrium Thinking, Extrapolation, and Bubbles",
-      "authors": "Francesca Bastianello, Paul Fontanier",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-03",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We develop a dynamic theory of “Partial Equilibrium Thinking” (PET), which micro-founds time-varying return extrapolation: extrapolative beliefs are present at all times, but only sometimes manifest themselves in explosive ways. We formalize the distinction between normal times shocks and “displacement shocks,” and study their interaction with extrapolative beliefs. In normal times, PET generates constant extrapolation and momentum. After a displacement shock that increases uncertainty, PET leads to stronger and time-varying extrapolation, triggering bubbles and endogenous crashes. Our theory sheds light on both market dynamics in normal times and Kindleberger’s narrative of bubbles within a unified framework.</jats:p>",
-      "doi": "10.1093/rfs/hhag053",
-      "url": "https://doi.org/10.1093/rfs/hhag053"
     }
   ]
 }
