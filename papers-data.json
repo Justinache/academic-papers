@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T10:10:09.367Z",
-  "count": 500,
+  "lastUpdated": "2026-12-06T09:51:38.347Z",
+  "count": 503,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -131,6 +131,16 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.</jats:p>",
       "doi": "10.1111/jofi.70105",
       "url": "https://doi.org/10.1111/jofi.70105"
+    },
+    {
+      "title": "The Development of Domestic Bond Markets",
+      "authors": "Amanda Dos Santos",
+      "journal": "Review of Financial Studies",
+      "field": "Finance",
+      "date": "2026-12-03",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution. (JEL E44, F34, G12, G32, H63, O16)</jats:p>",
+      "doi": "10.1093/rfs/hhag103",
+      "url": "https://doi.org/10.1093/rfs/hhag103"
     },
     {
       "title": "Political Voice and (Mortgage) Market Participation: Evidence from the dilution of Voting Rights Act",
@@ -393,6 +403,16 @@
       "url": "https://doi.org/10.1093/qje/qjag062"
     },
     {
+      "title": "A Sparsity Test of the Factor Loading Matrix: A Diagnostic Tool in Asset Pricing",
+      "authors": "Junnan He, Lingxiao Zhao, Guofu Zhou",
+      "journal": "Review of Financial Studies",
+      "field": "Finance",
+      "date": "2026-11-30",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We propose a novel test for sparsity in the factor loading matrix of characteristic-based asset pricing models. The test assesses whether cross-sectional return comovement can be explained by a small number of factors or requires a high-dimensional factor structure. Applying the test to a broad range of models, we find that at least 15 to 110 factors are needed, far exceeding conventional expectations. Our findings provide strong evidence against sparsity in factor loading matrices and challenge the prevailing view that a few factors suffice to explain asset returns, highlighting the importance of rich factor structures in asset pricing.</jats:p>",
+      "doi": "10.1093/rfs/hhag102",
+      "url": "https://doi.org/10.1093/rfs/hhag102"
+    },
+    {
       "title": "Firms’ Perceived Cost of Capital",
       "authors": "Niels Joachim Gormsen, Kilian Huber",
       "journal": "Quarterly Journal of Economics",
@@ -421,6 +441,26 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study how generative artificial intelligence (GenAI) affects creative goods markets using data from a large stock images marketplace. In December 2022, the platform announced it would allow artists to sell GenAI-produced images, subject to two conditions: all GenAI images must be labeled, and GenAI would be prohibited in certain markets. We exploit this policy variation using a difference-in-differences design. We estimate a 136% increase in image production and 47% increase in active artists, accompanied by a 15% decline in non-GenAI production and 29% decline in non-GenAI active artists. On the demand side, total sales increase by 82%, but non-GenAI sales fall by 28% and non-GenAI sales rates decline by 3 percentage points. We use image embeddings to develop novel measures of image quality, characteristics, and market composition.We find that quality (measured as predicted sales probability) increases by 9 percentage points overall and 2 percentage points for non-GenAI content, suggesting low-quality non-GenAI artists exit. Our product characteristic measures indicate that GenAI production is heavily concentrated in characteristic space, potentially limiting the value of these images to the market. Non-GenAI production responds to GenAI by differentiating into niches. We discuss implications for copyright policy and the longer-run sustainability of original creative work.</jats:p>",
       "doi": "10.1093/qje/qjag058",
       "url": "https://doi.org/10.1093/qje/qjag058"
+    },
+    {
+      "title": "Fintech Expansion",
+      "authors": "Jing Huang",
+      "journal": "Review of Financial Studies",
+      "field": "Finance",
+      "date": "2026-11-24",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>I study credit market outcomes with different competing lending technologies: a fintech lender that learns from data and can seize on-platform sales, and a banking sector that relies on physical collateral. Despite flexible information acquisition technology, endogenous fintech learning is surprisingly coarse, with a single threshold that screens out low-quality borrowers. As fintech lending technology improves, better enforcement harms, while better information technology benefits traditional banking sector profits. Big data technology enables the fintech to leverage data from its early-stage operations in unbanked markets to develop predictive models that support expansion into wealthier markets. (JEL G21, L13, L52, O33, O36)</jats:p>",
+      "doi": "10.1093/rfs/hhag101",
+      "url": "https://doi.org/10.1093/rfs/hhag101"
+    },
+    {
+      "title": "Collateral Demand in Wholesale Funding Markets",
+      "authors": "Jamie Coen, Patrick Coen, Anne-Caroline Hüser",
+      "journal": "Review of Financial Studies",
+      "field": "Finance",
+      "date": "2026-11-23",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Repo markets are systemically important funding markets, but are also used by firms to obtain the assets provided as collateral. We build and structurally estimate a model of trade between heterogeneous firms in the sterling gilt repo market, and show that this collateral demand depresses repo market activity and can impede the transmission of monetary policy. We quantify how well-designed central bank repo facilities can improve outcomes: if the central bank were to lend out the assets on its balance sheet following quantitative easing, transmission and total firm surplus would improve by 20% and 38%, respectively.</jats:p>",
+      "doi": "10.1093/rfs/hhag099",
+      "url": "https://doi.org/10.1093/rfs/hhag099"
     },
     {
       "title": "How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis",
@@ -528,7 +568,7 @@
       "journal": "Review of Financial Studies",
       "field": "Finance",
       "date": "2026-11-12",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The quality of investors’ information across different horizons has real effects. When managers care about the effect of investment on their stock price, a decline in the informativeness of investors’ signals about long-term cash flows leads firms with long-term projects to cut investment more than firms with short-term projects. Using a novel, hand-collected measure of project horizons, we confirm this hypothesis: relative to firms with short-term projects, the investment of firms with long-term projects decreases by 3.7% following a 1-standard-deviation drop in the quality of investors’ long-term information. This effect becomes larger when managers prioritize current stock prices. (JEL D84, G14, G17, M41).</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The quality of investors’ information across different horizons has real effects. When managers care about the effect of investment on their stock price, a decline in the informativeness of investors’ signals about long-term cash flows leads firms with long-term projects to cut investment more than firms with short-term projects. Using a novel, hand-collected measure of project horizons, we confirm this hypothesis: relative to firms with short-term projects, the investment of firms with long-term projects decreases by 3.7% following a 1-standard-deviation drop in the quality of investors’ long-term information. This effect becomes larger when managers prioritize current stock prices.</jats:p>",
       "doi": "10.1093/rfs/hhag097",
       "url": "https://doi.org/10.1093/rfs/hhag097"
     },
@@ -648,7 +688,7 @@
       "journal": "Review of Financial Studies",
       "field": "Finance",
       "date": "2026-11-03",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We measure investors’ short- and long-term stock-return expectations using both options and survey data. These expectations at different horizons reveal what investors think their own short-term expectations will be in the future, or forward return expectations. Across data sources, investors’ forward return expectations are countercyclical, especially when measured as forward risk premiums. This countercyclical variation is, however, excessive, as changes in forward return expectations are too large relative to subsequent realized short-term expectations. The excess variation in forward return expectations can help account for a meaningful share of the stock-price declines during the global financial crisis and the COVID-19 crisis. (JEL G10, G12, G40)</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We measure investors’ short- and long-term stock-return expectations using both options and survey data. These expectations at different horizons reveal what investors think their own short-term expectations will be in the future, or forward return expectations. Across data sources, investors’ forward return expectations are countercyclical, especially when measured as forward risk premiums. This countercyclical variation is, however, excessive, as changes in forward return expectations are too large relative to subsequent realized short-term expectations. The excess variation in forward return expectations can help account for a meaningful share of the stock-price declines during the global financial crisis and the COVID-19 crisis.</jats:p>",
       "doi": "10.1093/rfs/hhag096",
       "url": "https://doi.org/10.1093/rfs/hhag096"
     },
@@ -658,7 +698,7 @@
       "journal": "Review of Financial Studies",
       "field": "Finance",
       "date": "2026-11-03",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We decompose cross-sectional differences in the level of price-earnings ratios using professional forecasts. High price-earnings ratios are accounted for by both low expected returns and overly high expected earnings growth. The magnitudes and timing of the comovements between prices, earnings growth, and returns are consistent with gradual learning rather than expectations being highly sensitive to recent realizations. Earnings growth surprises do not translate 1-1 into one-period returns but instead are gradually reflected in returns over time. A structural risk-premium model incorporating constant-gain learning about mean earnings growth replicates our findings and generates realistic dispersion and persistence in price-earnings ratios. (JEL G11, G12, G14, G40)</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We decompose cross-sectional differences in the level of price-earnings ratios using professional forecasts. High price-earnings ratios are accounted for by both low expected returns and overly high expected earnings growth. The magnitudes and timing of the comovements between prices, earnings growth, and returns are consistent with gradual learning rather than expectations being highly sensitive to recent realizations. Earnings growth surprises do not translate 1-1 into one-period returns but instead are gradually reflected in returns over time. A structural risk-premium model incorporating constant-gain learning about mean earnings growth replicates our findings and generates realistic dispersion and persistence in price-earnings ratios.</jats:p>",
       "doi": "10.1093/rfs/hhag095",
       "url": "https://doi.org/10.1093/rfs/hhag095"
     },
@@ -4991,16 +5031,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Prior research has pointed to differences in organizational capital as a reason for the persistent performance discrepancies among otherwise similar firms. In this paper, we develop and validate a new measure of organizational capital. Based on over a million crowd‐sourced employee reviews scraped from Glassdoor, we construct the measure of organizational capital at the firm‐year level using the word embedding model and ChatGPT‐generated synthetic reviews. Our measure varies over time in accordance with macro trends, and differs both across and within firms, reflecting firm heterogeneity and major internal changes. We validate our measure by testing empirical predictions of the properties of organizational capital discussed in prior literature. Our findings suggest that this measure captures a slowly evolving intangible asset that is significantly associated with firm performance and top management's influence, aligning with the conceptualization of organizational capital by Dessein and Prat. We further showcase applications of our measure in accounting, economics, finance, and management literature. Taken together, the paper provides implications for various stakeholders who are interested in assessing and managing firms' organizational capital.</jats:p>",
       "doi": "10.1111/1475-679x.70073",
       "url": "https://doi.org/10.1111/1475-679x.70073"
-    },
-    {
-      "title": "A Cognitive Theory of Reasoning and Choice",
-      "authors": "Pedro Bordalo, Nicola Gennaioli, Giacomo Lanzani, Andrei Shleifer",
-      "journal": "Quarterly Journal of Economics",
-      "field": "Economics",
-      "date": "2026-06-05",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We present a theory of choice in which attention to the features of options is determined by the decision maker’s categorization of the current problem in a set of problems she solved in the past. Categorization depends on goal-relevant and contextual problem-level features. The model yields heterogeneity in attention and choice in a given problem based on different past experiences and instability when changes in irrelevant context cause recategorization. We show that heterogeneous and unstable representations of a choice problem unify major biases in judgment and decision making.</jats:p>",
-      "doi": "10.1093/qje/qjag023",
-      "url": "https://doi.org/10.1093/qje/qjag023"
     }
   ]
 }
