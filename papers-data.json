@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T10:57:27.789Z",
-  "count": 503,
+  "lastUpdated": "2026-12-08T12:47:31.525Z",
+  "count": 505,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -103,6 +103,16 @@
       "url": "https://doi.org/10.1016/j.jfineco.2026.104416"
     },
     {
+      "title": "Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation",
+      "authors": "Kevin D. Chen, Wayne R. Guay, Richard A. Lambert",
+      "journal": "Journal of Accounting Research",
+      "field": "Accounting",
+      "date": "2026-12-08",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This paper provides a theoretical framework for studying the joint design of board structure and executive compensation. The conventional view is that as a board monitors more intensely, there is less of a need for high‐powered equity incentives. However, to monitor effectively, the board also requires more information from the CEO, and without proper incentives, the CEO may not disclose the information. We formalize this intuition and show that CEO equity incentives are determined jointly with board monitoring and advising. In equilibrium, board monitoring intensity can be positively or negatively related to equity incentives, depending on the nature of incentive conflicts. Further, we identify conditions under which board advising intensity and equity compensation are substitutes or complements. Our analysis sheds light on the observed correlations between board structure and executive compensation and offers new testable predictions about how these ubiquitous governance instruments cluster together.</jats:p>",
+      "doi": "10.1111/1475-679x.70099",
+      "url": "https://doi.org/10.1111/1475-679x.70099"
+    },
+    {
       "title": "Higher‐Moment Risk",
       "authors": "Niels Joachim Gormsen, Christian Skov Jensen",
       "journal": "Journal of Finance",
@@ -111,6 +121,16 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.</jats:p>",
       "doi": "10.1111/jofi.70107",
       "url": "https://doi.org/10.1111/jofi.70107"
+    },
+    {
+      "title": "Incentive Effects of Performance Targets: Evidence from the Field",
+      "authors": "Martin Artz, Jens Böke, Martin Holzhacker, Michal Matějka",
+      "journal": "Journal of Accounting Research",
+      "field": "Accounting",
+      "date": "2026-12-04",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Economic theory predicts that the strength of target‐based incentives depends on recent performance and therefore varies within an evaluation period. Our study provides some of the first empirical evidence on this within‐period variation in the incentive effects of targets. Specifically, we use field data on the performance of retail store employees evaluated relative to monthly targets. We exploit exogenous changes in target difficulty due to abnormal weather to show that challenging but achievable targets increase daily sales and that this incentive effect gets stronger as the month unfolds. However, the likelihood that targets remain challenging but achievable gets smaller as the end of the month approaches, and, in combination, these two forces imply that average target‐based incentives are relatively weak both at the beginning and at the end of each period.</jats:p>",
+      "doi": "10.1111/1475-679x.70101",
+      "url": "https://doi.org/10.1111/1475-679x.70101"
     },
     {
       "title": "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
@@ -411,6 +431,26 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We propose a novel test for sparsity in the factor loading matrix of characteristic-based asset pricing models. The test assesses whether cross-sectional return comovement can be explained by a small number of factors or requires a high-dimensional factor structure. Applying the test to a broad range of models, we find that at least 15 to 110 factors are needed, far exceeding conventional expectations. Our findings provide strong evidence against sparsity in factor loading matrices and challenge the prevailing view that a few factors suffice to explain asset returns, highlighting the importance of rich factor structures in asset pricing.</jats:p>",
       "doi": "10.1093/rfs/hhag102",
       "url": "https://doi.org/10.1093/rfs/hhag102"
+    },
+    {
+      "title": "Audit Committee Independence and Auditor‐Manager Disputes",
+      "authors": "Sandra K. Kronenberger, Sebastian Kronenberger, Minlei Ye",
+      "journal": "Journal of Accounting Research",
+      "field": "Accounting",
+      "date": "2026-11-30",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We analyze the role of audit committee (AC) independence in resolving disagreements between management and the auditor regarding financial reporting. Common intuition suggests that the AC must be independent from management to be able to support the auditor against the manager's manipulation attempts. In contrast, we show that some dependence on management can increase shareholder value despite weakening oversight. Dependence can create value through two channels: It can induce higher audit effort in response to increased managerial manipulation and correct ex post inefficiencies in the AC's settling decision. The optimal degree of independence varies with the relative costs of overinvestment and underinvestment. We further show that dependence can affect real activities by increasing managers' incentives to exert productive effort. Our analysis highlights how strategic interactions among the AC, auditor, and manager shape the impact of AC independence on shareholder value.</jats:p>",
+      "doi": "10.1111/1475-679x.70100",
+      "url": "https://doi.org/10.1111/1475-679x.70100"
+    },
+    {
+      "title": "The Impact of the New Revenue Standard on Accruals Quality: An Analysis of ASC 606 and ASC 340‐40",
+      "authors": "Huiyu He",
+      "journal": "Journal of Accounting Research",
+      "field": "Accounting",
+      "date": "2026-11-30",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>The new revenue standard (ASU 2014‐09, codified in ASC 606 and ASC 340‐40) establishes a comprehensive framework to account for contracts with customers, replacing most existing revenue recognition rules. Using as‐reported data to construct aggregate accruals that are potentially affected by the new revenue standard (i.e., sales‐related accruals), I find that the new revenue standard significantly improves the quality of sales‐related accruals on average, as measured by future cash flow predictability. The improvement comes from both the revenue guidance (ASC 606) and the cost guidance (ASC 340‐40). Within the five‐step framework of ASC 606, each step contributes to the improvement to varying degrees. Further analysis indicates that the improvement persists across firms with different accounting impacts. As corroborative evidence, I find that the new revenue standard enhances revenue‐expense matching and reduces a structurally estimated accrual error. Collectively, the results suggest that the new revenue standard achieves its objective of providing a robust framework for recognizing revenue across transactions and industries.</jats:p>",
+      "doi": "10.1111/1475-679x.70094",
+      "url": "https://doi.org/10.1111/1475-679x.70094"
     },
     {
       "title": "Firms’ Perceived Cost of Capital",
@@ -5001,26 +5041,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We develop an empirical proxy for companies’ differential communication to local and foreign investors using translation differences in public disclosure. We validate our proxy using a field experiment and then use this proxy to document that differential communication is associated with increases in information asymmetry between local and foreign investors. It is also linked to decreases in the relative information quality of foreign analysts, even when foreign demand for information is high and communication costs are low. These and a variety of supporting tests, including those using an alternative artificial intelligence (AI)-based measure of translation differences, suggest that firms engage in differential communication because of a preference for local investors and when responding to incentives to maximize stock price. This study highlights the role of differential communication as one driver of local information advantage in our setting.</jats:p>\n                  <jats:p>Data Availability: Most data are available from publicly available sources, as described in the paper. The field experiment data are available upon request.</jats:p>\n                  <jats:p>JEL Classifications: G15; G14; M40; M41; G30.</jats:p>",
       "doi": "10.2308/tar-2023-0274",
       "url": "https://doi.org/10.2308/tar-2023-0274"
-    },
-    {
-      "title": "Private Equity and Pay Gaps Inside the Firm",
-      "authors": "Lily Fang, Jim Goldman, Alexandra Roulet",
-      "journal": "Journal of Finance",
-      "field": "Finance",
-      "date": "2026-06-08",
-      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Using two decades of French administrative data, we find that post‐leveraged buyout (LBO), target firms reduce within‐firm pay gaps while increasing profitability relative to control firms. Employee turnover drives the pay‐gap reduction. In target and control firms alike, turnovers reduce average pay more at the top of the wage distribution than at the bottom because separated employees are paid more—new joiners less—than similar employees, especially among skilled employees. LBOs amplify this effect through increased turnover among managers. Post‐buyout, p90/p10, gender, age, and managers/non‐managers pay gaps decline by 3%, 9%, 21%, and 4% and the employee pool becomes younger.</jats:p>",
-      "doi": "10.1111/jofi.70043",
-      "url": "https://doi.org/10.1111/jofi.70043"
-    },
-    {
-      "title": "Report of the Editor of\n                    The Journal of Finance\n                    for the Year 2025",
-      "authors": "Antoinette Schoar",
-      "journal": "Journal of Finance",
-      "field": "Finance",
-      "date": "2026-06-08",
-      "abstract": "",
-      "doi": "10.1111/jofi.70061",
-      "url": "https://doi.org/10.1111/jofi.70061"
     },
     {
       "title": "Measuring Organizational Capital",
