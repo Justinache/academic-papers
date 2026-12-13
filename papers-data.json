@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T16:28:05.004Z",
-  "count": 495,
+  "lastUpdated": "2026-12-13T15:30:27.134Z",
+  "count": 494,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -141,6 +141,16 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct investment loss, and substantially adds to the social cost of fraud. (JEL G11, G40, G51, J22)</jats:p>",
       "doi": "10.1093/rfs/hhag110",
       "url": "https://doi.org/10.1093/rfs/hhag110"
+    },
+    {
+      "title": "Strategic Wishful Thinking: Implications for Forecasts",
+      "authors": "Snehal Banerjee, Jesse Davis, Naveen Gondhi",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-12-11",
+      "abstract": "",
+      "doi": "10.1086/743916",
+      "url": "https://doi.org/10.1086/743916"
     },
     {
       "title": "U.S. Interest Rate Surprises and Currency Returns",
@@ -3333,16 +3343,6 @@
       "url": "https://doi.org/10.1086/743901"
     },
     {
-      "title": "Strategic Wishful Thinking: Implications for Forecasts",
-      "authors": "Snehal Banerjee, Jesse Davis, Naveen Gondhi",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-08-31",
-      "abstract": "",
-      "doi": "10.1086/743916",
-      "url": "https://doi.org/10.1086/743916"
-    },
-    {
       "title": "Long Rates, Life Insurers, and Credit Spreads",
       "authors": "Ziang Li",
       "journal": "Review of Financial Studies",
@@ -4941,16 +4941,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We compare the earnings information produced by the five largest forecast data providers (FDPs)—Bloomberg, Capital IQ, FactSet, I/B/E/S, and Zacks—and observe substantial differences across FDPs in both forecasted and actual street earnings values, and thus the earnings surprise, for the same firm‐quarter. We provide evidence that differences in the earnings surprise across FDPs for the same firm‐quarter (i.e., “FDP differences”) have economically meaningful implications for price responsiveness and liquidity around earnings announcements. We also find that, for announcements where FDPs disagree about whether the announcing firm missed or beat earnings expectations, investors are more likely to side with higher‐quality FDPs but may not fully impound the implications of FDP quality differences during the announcement window. On average, relative to the other FDPs, I/B/E/S ranks highly in our measure of FDP quality, such that investor reactions are likely to align with I/B/E/S earnings information, validating its use as a representative FDP in academic research. Taken together, our results are consistent with FDPs pursuing differentiated information production strategies that generate capital market frictions when these strategies lead to material FDP differences.</jats:p>",
       "doi": "10.1111/1475-679x.70072",
       "url": "https://doi.org/10.1111/1475-679x.70072"
-    },
-    {
-      "title": "The Variance Premium and Seasonal Momentum in Option Returns",
-      "authors": "Steven L Heston, Christopher S Jones, Mehdi Khorram, Shuaiqi Li, Haitao Mo",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-13",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We develop a model-free measure of the variance premium by constructing option portfolios whose returns are highly correlated with realized stock variance. This effectively decomposes returns into realized variance minus implied variance. We apply this decomposition to document a novel quarterly cross-sectional continuation pattern in both realized variance and implied variance of individual stocks. Implied variance underanticipates the seasonality of realized variance, so options that performed well at quarterly lags continue to earn high returns in the future. Quarterly periodicity in realized stock variance only occurs on days with analyst earning revisions, suggesting an informational channel for this pattern.</jats:p>",
-      "doi": "10.1093/rfs/hhag057",
-      "url": "https://doi.org/10.1093/rfs/hhag057"
     }
   ]
 }
