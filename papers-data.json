@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-14T16:49:42.273Z",
-  "count": 494,
+  "lastUpdated": "2026-12-15T21:11:13.990Z",
+  "count": 500,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -113,6 +113,36 @@
       "url": "https://doi.org/10.1016/j.jfineco.2026.104415"
     },
     {
+      "title": "Monetary policy transmission through cross-selling banks",
+      "authors": "Christoph Basten, Ragnar Juelsrud",
+      "journal": "Journal of Financial Economics",
+      "field": "Finance",
+      "date": "2027-01-01",
+      "abstract": "",
+      "doi": "10.1016/j.jfineco.2026.104418",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104418"
+    },
+    {
+      "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
+      "authors": "Luis Bosshart, Matthias Weigand",
+      "journal": "Quarterly Journal of Economics",
+      "field": "Economics",
+      "date": "2026-12-12",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliamentary decline by reducing contracting frictions in resource mobilization. With parliaments eliminated, militarized absolutist regimes persisted for centuries. Our findings highlight a dynamic trade-off in the concentration of executive power during states of emergency.</jats:p>",
+      "doi": "10.1093/qje/qjag064",
+      "url": "https://doi.org/10.1093/qje/qjag064"
+    },
+    {
+      "title": "Demand in the Option Market and the Pricing Kernel",
+      "authors": "Caio Almeida, Gustavo Freire",
+      "journal": "Journal of Finance",
+      "field": "Finance",
+      "date": "2026-12-12",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    We show that net demand in the S&amp;P 500 option market is fundamental to explain empirical puzzles related to the pricing kernel and its shape. When public investors (nonmarket makers) are exposed to variance risk by\n                    <jats:italic>net‐selling</jats:italic>\n                    options, the pricing kernel is U‐shaped, expected option returns are low, and the variance risk premium is high. Conversely, when public investors are protected against variance risk by\n                    <jats:italic>net‐buying</jats:italic>\n                    options, the pricing kernel is decreasing in market returns, expected option returns are high, and the variance risk premium is low. Our findings support equilibrium models with heterogeneous agents in which options are nonredundant.\n                  </jats:p>",
+      "doi": "10.1111/jofi.70101",
+      "url": "https://doi.org/10.1111/jofi.70101"
+    },
+    {
       "title": "The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana",
       "authors": "Esther Duflo, Pascaline Dupas, Michael Kremer",
       "journal": "Quarterly Journal of Economics",
@@ -163,6 +193,16 @@
       "url": "https://doi.org/10.1093/rfs/hhag109"
     },
     {
+      "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+      "authors": "Sehoon Kim, Tao Li, Yanbin Wu",
+      "journal": "Journal of Finance",
+      "field": "Finance",
+      "date": "2026-12-10",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those with lower emissions, retire more carbon offsets rather than decarbonize in‐house. Firms that lack climate‐related governance mechanisms or face limited external scrutiny of climate claims strategically retire larger quantities of low‐quality, inexpensive offsets. Our findings are consistent with offsets being used to outsource transition efforts as well as with the strategic use of offsets for “transition‐washing” purposes.</jats:p>",
+      "doi": "10.1111/jofi.70108",
+      "url": "https://doi.org/10.1111/jofi.70108"
+    },
+    {
       "title": "Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies",
       "authors": "Antoinette Schoar, Yang Sun",
       "journal": "Review of Financial Studies",
@@ -171,6 +211,26 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher self-assessed literacy are harder to convince of opposing advice. Finally, misaligned advisor incentives reduce the effectiveness of advice. (JEL C91, G41, G53)</jats:p>",
       "doi": "10.1093/rfs/hhag104",
       "url": "https://doi.org/10.1093/rfs/hhag104"
+    },
+    {
+      "title": "Eliciting Expectations",
+      "authors": "Samuel M. Hartzmark, Abigail B. Sussman",
+      "journal": "Journal of Finance",
+      "field": "Finance",
+      "date": "2026-12-09",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report\n                    <jats:italic>differences</jats:italic>\n                    in means and volatilities irrespective of method. For\n                    <jats:italic>levels</jats:italic>\n                    , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.\n                  </jats:p>",
+      "doi": "10.1111/jofi.70109",
+      "url": "https://doi.org/10.1111/jofi.70109"
+    },
+    {
+      "title": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought",
+      "authors": "Raghuram G. Rajan, Rodney Ramcharan",
+      "journal": "Journal of Finance",
+      "field": "Finance",
+      "date": "2026-12-09",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.</jats:p>",
+      "doi": "10.1111/jofi.70103",
+      "url": "https://doi.org/10.1111/jofi.70103"
     },
     {
       "title": "Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation",
@@ -238,7 +298,7 @@
       "journal": "Review of Financial Studies",
       "field": "Finance",
       "date": "2026-12-03",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution. (JEL E44, F34, G12, G32, H63, O16)</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution.</jats:p>",
       "doi": "10.1093/rfs/hhag103",
       "url": "https://doi.org/10.1093/rfs/hhag103"
     },
