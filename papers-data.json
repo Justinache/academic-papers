@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T13:09:20.611Z",
+  "lastUpdated": "2026-12-17T08:02:08.276Z",
   "count": 500,
   "papers": [
     {
@@ -561,6 +561,306 @@
       "abstract": "",
       "doi": "10.1086/745133",
       "url": "https://doi.org/10.1086/745133"
+    },
+    {
+      "title": "Editorial data",
+      "authors": "Elizabeth Blankespoor, Ed deHaan, Wayne Guay, Mark Lang, Nemit Shroff, Kevin Smith, Joanna Wu",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101959",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101959"
+    },
+    {
+      "title": "Managerial delegation within firms and peer information environment",
+      "authors": "Jalal Sani",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101951",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101951"
+    },
+    {
+      "title": "Macroeconomic implications of accounting standards",
+      "authors": "Hyun Hwang, Eunhee Kim, Volker Laux",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101953",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101953"
+    },
+    {
+      "title": "Judge financial holdings and case outcomes: Evidence from judge financial disclosures",
+      "authors": "Tuhin Harit, Sunil Parupati, Jedson Pinto, Gil Sadka",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101949",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101949"
+    },
+    {
+      "title": "Video-based deception detection and financial fraud",
+      "authors": "Binglei Duan, Danqi Hu, Hai Lu",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101955",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101955"
+    },
+    {
+      "title": "The good idea dilemma",
+      "authors": "Eti Einhorn, Nisan Langberg, Tsahi Versano",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101954",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101954"
+    },
+    {
+      "title": "Unaffiliated component auditors and audit fee models: The case of lowballing",
+      "authors": "Angela K. Pettinicchio, Peter F. Pope, Alessandra Scimeca",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101956",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101956"
+    },
+    {
+      "title": "Diversification versus consumption motives for early exercise of employee stock options",
+      "authors": "Kevin J. Murphy, Marshall Vance",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101957",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101957"
+    },
+    {
+      "title": "Navigating new accounting standards: Implications for firms and their auditors",
+      "authors": "Will Anding",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101952",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101952"
+    },
+    {
+      "title": "Direct and indirect effects of transparency regulation",
+      "authors": "Matthias Breuer, Patricia Breuer",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101950",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101950"
+    },
+    {
+      "title": "Interpreting the effects of rule 10b5-1 reform",
+      "authors": "Colleen Honigsberg, Robert J. Jackson",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101933",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101933"
+    },
+    {
+      "title": "Knowledge is power: A field experiment in the Chinese and US stock markets",
+      "authors": "Sonia Man-Lai Wong, Yuan Xue, Bohui Zhang, Xiaofeng Zhao",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101935",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101935"
+    },
+    {
+      "title": "The role of accounting in the informal economy",
+      "authors": "Marcela Aguilar, Gary Lind, K. Ramesh",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101934",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101934"
+    },
+    {
+      "title": "What drives banks’ overreaction to loan loss information? Discussion of imperfect expectations in loan loss forecasts",
+      "authors": "Scott Liao, Brent A. Schmidt",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101936",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101936"
+    },
+    {
+      "title": "Regulating via social media: Deterrence effects of the SEC's use of Twitter",
+      "authors": "Raphael Duguay, Jinjie Lin, Jake Thomas, Laiyi Yin",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101938",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101938"
+    },
+    {
+      "title": "Measurement error when estimating covenant slack and violations",
+      "authors": "Scott Dyreng, Elia Ferracuti, Robert Hills, Matthew Kubic",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101937",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101937"
+    },
+    {
+      "title": "How does product market competition affect disclosure of management forecasts? Evidence from China imports",
+      "authors": "Zhihong Chen, Charles Hsu, Ruichao Zhu",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101913",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101913"
+    },
+    {
+      "title": "Auditing smart contracts",
+      "authors": "Wayne Landsman, Evgeny Lyandres, Edward Maydew, Daniel Rabetti, Che Zhang",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101911",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101911"
+    },
+    {
+      "title": "The sound of uncertainty: Examining managerial acoustic uncertainty in conference calls",
+      "authors": "Daniela De la Parra, John Gallemore",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101914",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101914"
+    },
+    {
+      "title": "Imperfect expectations in loan loss forecasts",
+      "authors": "Sanjeev Bhojraj, Anya Kleymenova, Miao Liu, Yao Lu, Partha Sengupta",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101930",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101930"
+    },
+    {
+      "title": "Independence at what cost? Regulation, accounting careers, and human capital",
+      "authors": "Vivek Pandey, Xingyu Shen, Joanna S. Wu, Xixi Xiao",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101916",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101916"
+    },
+    {
+      "title": "Private firms and the economic role of accounting: A review of empirical research",
+      "authors": "Darren Bernard, Andrew G. Sutherland",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101929",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101929"
+    },
+    {
+      "title": "Discussion of 'Private firms and the economic role of accounting: A review of empirical research'",
+      "authors": "Lakshmanan Shivakumar",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101928",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101928"
+    },
+    {
+      "title": "Auditor independence and human capital: Complements, not substitutes",
+      "authors": "Joshua T. White",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101917",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101917"
+    },
+    {
+      "title": "Discussion of “Auditing smart contracts”: Assurance in the world of decentralized finance",
+      "authors": "Andreas Park",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101925",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101925"
+    },
+    {
+      "title": "Insider trading after the 2022 Rule 10b5-1 amendment",
+      "authors": "Sehwa Kim, Seil Kim, Shiva Rajgopal",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101932",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101932"
+    },
+    {
+      "title": "Earnings management in private equity portfolio firms during fundraising",
+      "authors": "Brian K. Baik",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101926",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101926"
+    },
+    {
+      "title": "Accounting and the informal economy: A review and discussion",
+      "authors": "Rimmy E. Tomy",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101927",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101927"
+    },
+    {
+      "title": "Corporate engagement with the media",
+      "authors": "Rachel W. Flam, Emily Shafron, Nathan Y. Sharp, Brady J. Twedt",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101973",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101973"
+    },
+    {
+      "title": "Banks’ versus regulators’ disclosure choices in the presence of adverse selection and runs",
+      "authors": "Carlos Corona, Lucas Mahieux",
+      "journal": "Journal of Accounting and Economics",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "",
+      "doi": "10.1016/j.jacceco.2026.101972",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101972"
     },
     {
       "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
@@ -1413,7 +1713,7 @@
       "url": "https://doi.org/10.2308/tar-2024-0646"
     },
     {
-      "title": "Public Sentiment and Share Repurchases",
+      "title": "Public sentiment and share repurchases",
       "authors": "Vishal P. Baloria, Alvis K. Lo, Susan Shu, Enshuai Yu",
       "journal": "Journal of Accounting and Economics",
       "field": "Accounting",
@@ -1421,16 +1721,6 @@
       "abstract": "",
       "doi": "10.1016/j.jacceco.2026.101958",
       "url": "https://doi.org/10.1016/j.jacceco.2026.101958"
-    },
-    {
-      "title": "Editorial data",
-      "authors": "Elizabeth Blankespoor, Ed deHaan, Wayne Guay, Mark Lang, Nemit Shroff, Kevin Smith, Joanna Wu",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-11-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101959",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101959"
     },
     {
       "title": "Rational Information Acquisition Screens",
@@ -2203,16 +2493,6 @@
       "url": "https://doi.org/10.1093/qje/qjag035"
     },
     {
-      "title": "Managerial delegation within firms and peer information environment",
-      "authors": "Jalal Sani",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101951",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101951"
-    },
-    {
       "title": "Do Commercial Property Taxes Affect Business Microlocation Decisions?",
       "authors": "Brayden D. Bulloch, Fabio B. Gaertner, Jeffrey L. Hoopes",
       "journal": "The Accounting Review",
@@ -2251,16 +2531,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>The Global Intangible Low-Taxed Income (GILTI) provision, enacted under the 2017 U.S. tax reform, aimed to deter profit shifting by U.S. multinational corporations (MNCs) but has raised concerns about unintended incentives to shift tangible investments abroad. Using an ex ante identification strategy based on public financial statements, we document that an average MNC increases foreign tangible investment by approximately $256.2 million relative to 2017 levels to minimize GILTI tax. Although this finding could raise concerns that firms are reducing domestic tangible investment for foreign expansion, we find no significant decline in domestic tangible investment. Furthermore, we find GILTI firms increase both foreign and domestic innovation, including capital-intensive technologies. The positive domestic innovation spillovers support the intended effect of the U.S. tax reform in boosting domestic economic growth. Our evidence reveals how international tax provisions, though aimed at curbing profit shifting, can simultaneously create unintended incentives.</jats:p>\n                  <jats:p>JEL Classifications: M41; H25; H26.</jats:p>",
       "doi": "10.2308/tar-2024-0158",
       "url": "https://doi.org/10.2308/tar-2024-0158"
-    },
-    {
-      "title": "Macroeconomic implications of accounting standards",
-      "authors": "Hyun Hwang, Eunhee Kim, Volker Laux",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101953",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101953"
     },
     {
       "title": "From Text to Beta: Macroeconomic Disclosures and Firm-Level Systematic Risk",
@@ -2303,36 +2573,6 @@
       "url": "https://doi.org/10.2308/tar-2024-0348"
     },
     {
-      "title": "Judge financial holdings and case outcomes: Evidence from judge financial disclosures",
-      "authors": "Tuhin Harit, Sunil Parupati, Jedson Pinto, Gil Sadka",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101949",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101949"
-    },
-    {
-      "title": "Video-based deception detection and financial fraud",
-      "authors": "Binglei Duan, Danqi Hu, Hai Lu",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101955",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101955"
-    },
-    {
-      "title": "The good idea dilemma",
-      "authors": "Eti Einhorn, Nisan Langberg, Tsahi Versano",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101954",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101954"
-    },
-    {
       "title": "Beyond Greenwashing: Environmental Commitments and Gas Flaring in the African Oil Sector",
       "authors": "Samuel Chang, Hans B. Christensen, Andrew McKinley",
       "journal": "The Accounting Review",
@@ -2371,16 +2611,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This study examines how tenured BAF experience and navigate institutional structures while advancing their careers. Leveraging a qualitative approach, we find BAF encounter recurring forms of marginalization embedded in organizational structures that lead to social identity threats that destabilize their identities as scholars and teachers. BAF respond to these threats by employing agentic and self-preserving coping responses designed to affirm identity and negotiate career advancement. Although coping responses can be effective on an individual level, they do not transform institutional structures and can provoke pushback that reinscribes marginalization. The findings unsettle common assumptions that effort in conditions marked by objectivity and neutrality drives career advancement and highlight the institutional structures and invisible labor that BAF navigate to achieve career advancement. We fill the void in the literature examining how career advancement unfolds within racialized conditions of academic institutions and advance research on minoritized group status in accounting academia.</jats:p>",
       "doi": "10.2308/tar-2024-0836",
       "url": "https://doi.org/10.2308/tar-2024-0836"
-    },
-    {
-      "title": "Unaffiliated component auditors and audit fee models: The case of lowballing",
-      "authors": "Angela K. Pettinicchio, Peter F. Pope, Alessandra Scimeca",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101956",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101956"
     },
     {
       "title": "Balancing Act: How Unaffiliated Analysts Navigate Private Information Disadvantages",
@@ -2501,16 +2731,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Managers can boost reported earnings to meet capital market expectations by pursuing aggressive cost-minimization strategies that violate labor laws, such as pressuring frontline employees to forgo safety protocols or work off the clock. We investigate whether labor law violations, which benefit the firm at the expense of employees, fall disproportionately on nonwhite frontline employees. Across similar locations (e.g., stores or plants) within the same firm, we predict and find that locations with a higher share of nonwhite frontline employees are more likely to experience a labor law violation. This racial inequality in labor violations is especially pronounced in settings more prone to racial discrimination and during periods of acute capital market pressure to meet earnings benchmarks, providing insight into the mechanisms underlying the observed disparity. Our evidence suggests that capital market pressure is associated not only with labor violations but also with racial inequality in exposure to those violations.</jats:p>\n                  <jats:p>Data Availability: Data are available from the sources cited in the text.</jats:p>",
       "doi": "10.2308/tar-2024-0063",
       "url": "https://doi.org/10.2308/tar-2024-0063"
-    },
-    {
-      "title": "Diversification versus consumption motives for early exercise of employee stock options",
-      "authors": "Kevin J. Murphy, Marshall Vance",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-10-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101957",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101957"
     },
     {
       "title": "Audit Quality and Audit Partner Ownership of Non-Audit Businesses: Evidence from China",
@@ -3243,26 +3463,6 @@
       "url": "https://doi.org/10.2308/tar-2024-0518"
     },
     {
-      "title": "Navigating new accounting standards: Implications for firms and their auditors",
-      "authors": "Will Anding",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-09-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101952",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101952"
-    },
-    {
-      "title": "Direct and indirect effects of transparency regulation",
-      "authors": "Matthias Breuer, Patricia Breuer",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-09-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101950",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101950"
-    },
-    {
       "title": "Financial Statement Audits of Private Firms and IRS Enforcement Outcomes",
       "authors": "Michele S. Mullaney, Bridget Stomberg, Brian Williams",
       "journal": "The Accounting Review",
@@ -3913,46 +4113,6 @@
       "url": "https://doi.org/10.1257/aer.20231414"
     },
     {
-      "title": "Interpreting the effects of rule 10b5-1 reform",
-      "authors": "Colleen Honigsberg, Robert J. Jackson",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-08-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101933",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101933"
-    },
-    {
-      "title": "Knowledge is power: A field experiment in the Chinese and US stock markets",
-      "authors": "Sonia Man-Lai Wong, Yuan Xue, Bohui Zhang, Xiaofeng Zhao",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-08-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101935",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101935"
-    },
-    {
-      "title": "The role of accounting in the informal economy",
-      "authors": "Marcela Aguilar, Gary Lind, K. Ramesh",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-08-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101934",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101934"
-    },
-    {
-      "title": "What drives banks’ overreaction to loan loss information? Discussion of imperfect expectations in loan loss forecasts",
-      "authors": "Scott Liao, Brent A. Schmidt",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-08-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101936",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101936"
-    },
-    {
       "title": "Broker In-House ESG Research",
       "authors": "Yixin Wei, Steven F. Cahan, Li Chen",
       "journal": "The Accounting Review",
@@ -3961,16 +4121,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This study examines the determinants and consequences of broker in-house ESG research. Using manually collected brokerage ESG research data, we find that the provision of in-house ESG research is positively related to both demand-side factors (client demand, internal demand, and local ESG awareness) and supply-side factors (broker size and coverage of sustainable industries). Regarding the consequences of such research, we find that in-house ESG research is associated with improved earnings forecast accuracy in industries where ESG is more salient. Further, the market reaction to earnings forecast revisions is stronger when equity analysts have access to in-house ESG research. Finally, we observe a consistent pattern suggesting that ESG analysts support equity analysts beyond forecast accuracy, as equity analysts with access to in-house ESG research issue more accurate target prices, more informative recommendation upgrades for ESG-heavy industries, and discuss ESG issues more extensively in their analyst reports.</jats:p>\n                  <jats:p>Data Availability Statement: The data used in this study are obtained from publicly available sources identified in the paper, as well as job posting data licensed from Lightcast. Sample construction procedures are described in the paper. Researchers interested in the job posting data should contact Lightcast directly, as access is subject to licensing restrictions.</jats:p>\n                  <jats:p>JEL Classifications: G14; G24; M41; M14.</jats:p>",
       "doi": "10.2308/tar-2023-0401",
       "url": "https://doi.org/10.2308/tar-2023-0401"
-    },
-    {
-      "title": "Regulating via social media: Deterrence effects of the SEC's use of Twitter",
-      "authors": "Raphael Duguay, Jinjie Lin, Jake Thomas, Laiyi Yin",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-08-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101938",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101938"
     },
     {
       "title": "Scalable Demand and Markups",
@@ -4051,16 +4201,6 @@
       "abstract": "",
       "doi": "10.1086/740221",
       "url": "https://doi.org/10.1086/740221"
-    },
-    {
-      "title": "Measurement error when estimating covenant slack and violations",
-      "authors": "Scott Dyreng, Elia Ferracuti, Robert Hills, Matthew Kubic",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-08-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101937",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101937"
     },
     {
       "title": "An Empirical Investigation of New and Existing Non-GAAP Exclusion Quality Indicators",
@@ -4783,126 +4923,6 @@
       "url": "https://doi.org/10.1093/qje/qjag034"
     },
     {
-      "title": "How does product market competition affect disclosure of management forecasts? Evidence from China imports",
-      "authors": "Zhihong Chen, Charles Hsu, Ruichao Zhu",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101913",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101913"
-    },
-    {
-      "title": "Auditing smart contracts",
-      "authors": "Wayne Landsman, Evgeny Lyandres, Edward Maydew, Daniel Rabetti, Che Zhang",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101911",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101911"
-    },
-    {
-      "title": "The sound of uncertainty: Examining managerial acoustic uncertainty in conference calls",
-      "authors": "Daniela De la Parra, John Gallemore",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101914",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101914"
-    },
-    {
-      "title": "Imperfect expectations in loan loss forecasts",
-      "authors": "Sanjeev Bhojraj, Anya Kleymenova, Miao Liu, Yao Lu, Partha Sengupta",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101930",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101930"
-    },
-    {
-      "title": "Independence at what cost? Regulation, accounting careers, and human capital",
-      "authors": "Vivek Pandey, Xingyu Shen, Joanna S. Wu, Xixi Xiao",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101916",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101916"
-    },
-    {
-      "title": "Private firms and the economic role of accounting: A review of empirical research",
-      "authors": "Darren Bernard, Andrew G. Sutherland",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101929",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101929"
-    },
-    {
-      "title": "Discussion of 'Private firms and the economic role of accounting: A review of empirical research'",
-      "authors": "Lakshmanan Shivakumar",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101928",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101928"
-    },
-    {
-      "title": "Auditor independence and human capital: Complements, not substitutes",
-      "authors": "Joshua T. White",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101917",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101917"
-    },
-    {
-      "title": "Discussion of “Auditing smart contracts”: Assurance in the world of decentralized finance",
-      "authors": "Andreas Park",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101925",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101925"
-    },
-    {
-      "title": "Insider trading after the 2022 Rule 10b5-1 amendment",
-      "authors": "Sehwa Kim, Seil Kim, Shiva Rajgopal",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101932",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101932"
-    },
-    {
-      "title": "Earnings management in private equity portfolio firms during fundraising",
-      "authors": "Brian K. Baik",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101926",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101926"
-    },
-    {
-      "title": "Accounting and the informal economy: A review and discussion",
-      "authors": "Rimmy E. Tomy",
-      "journal": "Journal of Accounting and Economics",
-      "field": "Accounting",
-      "date": "2026-07-01",
-      "abstract": "",
-      "doi": "10.1016/j.jacceco.2026.101927",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101927"
-    },
-    {
       "title": "Too Good to Be True: Look-Ahead Bias in Empirical Options Research",
       "authors": "Jefferson Duarte, Christopher S Jones, Mehdi Khorram, Haitao Mo, Junbo L Wang",
       "journal": "Review of Financial Studies",
@@ -4981,26 +5001,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>A fundamental concern about green investing is that it may crowd out political support for public policies addressing negative externalities. We examine this concern in a preregistered experiment conducted shortly before a real referendum on a climate law in Switzerland. We find that offering an opportunity to invest in a climate-friendly fund does not reduce individual support for climate regulation, measured by political donations and voting intentions. A replication of the experiment in the United Kingdom yields similar results. Our estimates reject a crowding-out effect, suggesting instead a modest crowding-in effect of green investing on political support for green policies.</jats:p>",
       "doi": "10.1093/rfs/hhag055",
       "url": "https://doi.org/10.1093/rfs/hhag055"
-    },
-    {
-      "title": "Learning to Navigate a New Financial Technology",
-      "authors": "Emily Breza, Martin Kanz, Leora Klapper",
-      "journal": "Journal of Finance",
-      "field": "Finance",
-      "date": "2026-06-17",
-      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We present results from a field experiment that introduced digital payroll accounts to unbanked factory workers to examine how inexperienced consumers learn to use a new financial technology. We find that exposure to payroll accounts leads to increased account use, accelerated learning, and avoidance of common consumer protection risks. Those receiving electronic wage payments gradually build trust in the technology, learn to use accounts without assistance, and avoid illicit fees. Using experimental variation in assignment to bank versus mobile money accounts, we show that these impacts are concentrated in mobile money accounts, the newer, more complex, and less trusted financial technology.</jats:p>",
-      "doi": "10.1111/jofi.70062",
-      "url": "https://doi.org/10.1111/jofi.70062"
-    },
-    {
-      "title": "Consensus? An Examination of Differences in Earnings Information Across Forecast Data Providers",
-      "authors": "Stephannie Larocque, Jessica Watkins, Eric Weisbrod",
-      "journal": "Journal of Accounting Research",
-      "field": "Accounting",
-      "date": "2026-06-17",
-      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We compare the earnings information produced by the five largest forecast data providers (FDPs)—Bloomberg, Capital IQ, FactSet, I/B/E/S, and Zacks—and observe substantial differences across FDPs in both forecasted and actual street earnings values, and thus the earnings surprise, for the same firm‐quarter. We provide evidence that differences in the earnings surprise across FDPs for the same firm‐quarter (i.e., “FDP differences”) have economically meaningful implications for price responsiveness and liquidity around earnings announcements. We also find that, for announcements where FDPs disagree about whether the announcing firm missed or beat earnings expectations, investors are more likely to side with higher‐quality FDPs but may not fully impound the implications of FDP quality differences during the announcement window. On average, relative to the other FDPs, I/B/E/S ranks highly in our measure of FDP quality, such that investor reactions are likely to align with I/B/E/S earnings information, validating its use as a representative FDP in academic research. Taken together, our results are consistent with FDPs pursuing differentiated information production strategies that generate capital market frictions when these strategies lead to material FDP differences.</jats:p>",
-      "doi": "10.1111/1475-679x.70072",
-      "url": "https://doi.org/10.1111/1475-679x.70072"
     }
   ]
 }
