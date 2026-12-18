@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T08:02:08.276Z",
-  "count": 500,
+  "lastUpdated": "2026-12-18T07:43:25.723Z",
+  "count": 498,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -4981,26 +4981,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>A core responsibility of the Federal Reserve is to ensure financial stability by acting as the lender of last resort through its Discount Window (DW). The DW, however, has not been effective because its usage is stigmatized. In this paper, we use theory and experiments to study how such stigma can be cured. We find that behavioral inertia makes it difficult to fix a stigmatized DW, but adding a new backstop facility can help mitigate stigma. These results are consistent with the Federal Reserve’s experience.</jats:p>",
       "doi": "10.1093/rfs/hhag013",
       "url": "https://doi.org/10.1093/rfs/hhag013"
-    },
-    {
-      "title": "Beliefs About the Economy Are Excessively Sensitive to Household-Level Shocks: Evidence from Linked Survey and Administrative Data",
-      "authors": "Dmitry Taubinsky, Luigi Butera, Matteo Saccarola, Chen Lian",
-      "journal": "Quarterly Journal of Economics",
-      "field": "Economics",
-      "date": "2026-06-18",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study how people’s beliefs about the economy covary with household-level events, using a unique link between Danish administrative data and a large-scale survey of consumer expectations. We find that compared to actual inflation, people’s inflation forecasts covary much more strongly (and negatively) with both recently realized household income changes and measures of expected future household income changes. We formally establish that these findings are stark deviations from the Bayesian rational expectations benchmark. Similar results hold for perceptions of past inflation (backcasts), suggesting that imperfect recall is a key mechanism for biased forecasts. Building on this, a series of additional tests, some of which use data on adverse health events, suggests that the forecast biases are at least partly due to affect-cued recall. That is, negative (positive) household-level events cue negative (positive) recollections, which lead to pessimistic (optimistic) forecasts.</jats:p>",
-      "doi": "10.1093/qje/qjag032",
-      "url": "https://doi.org/10.1093/qje/qjag032"
-    },
-    {
-      "title": "Green Investing and Political Behavior",
-      "authors": "Florian Heeb, Julian F Kölbel, Stefano Ramelli, Anna Vasileva",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-18",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>A fundamental concern about green investing is that it may crowd out political support for public policies addressing negative externalities. We examine this concern in a preregistered experiment conducted shortly before a real referendum on a climate law in Switzerland. We find that offering an opportunity to invest in a climate-friendly fund does not reduce individual support for climate regulation, measured by political donations and voting intentions. A replication of the experiment in the United Kingdom yields similar results. Our estimates reject a crowding-out effect, suggesting instead a modest crowding-in effect of green investing on political support for green policies.</jats:p>",
-      "doi": "10.1093/rfs/hhag055",
-      "url": "https://doi.org/10.1093/rfs/hhag055"
     }
   ]
 }
