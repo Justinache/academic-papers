@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T08:22:08.331Z",
-  "count": 497,
+  "lastUpdated": "2026-12-22T08:27:06.884Z",
+  "count": 496,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -4961,16 +4961,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    We examine optimal capital requirements in a quantitative general equilibrium model with banks exposed to nondiversifiable borrower default risk. Contrary to standard models of bank default risk, our framework captures the limited upside, but significant downside risk of loan portfolio returns. This helps to reproduce the frequency and severity of\n                    <jats:italic>twin defaults</jats:italic>\n                    : simultaneously high firm and bank defaults. Hence, the optimal bank capital requirement, which trades off a lower frequency of twin defaults against restricting credit provision, is higher than under default risk models which underestimate the impact of borrower default on bank solvency.\n                  </jats:p>",
       "doi": "10.1111/jofi.70058",
       "url": "https://doi.org/10.1111/jofi.70058"
-    },
-    {
-      "title": "What Jobs Come to Mind? Stereotypes About Fields of Study",
-      "authors": "John J Conlon, Dev Patel",
-      "journal": "Quarterly Journal of Economics",
-      "field": "Economics",
-      "date": "2026-06-22",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We test for stereotyping—the exaggeration of representative traits—in a high-stakes economic environment. Using surveys administered among undergraduates at the Ohio State University as well as large-scale nationally representative data, we measure how U.S. first-year students perceive the relationship between college majors and occupations. We show that students greatly overestimate the likelihood that majors lead to their representative jobs (e.g., counselor for psychology, journalist for journalism). Using an implicit association test, we show that students associate majors with their representative careers and that these associations strongly predict belief biases, in line with a stereotyping mechanism. A simple equilibrium model of the labor market predicts that stereotyping reduces welfare by increasing misallocation, which we corroborate with correlational evidence on job/major mismatch. In a field experiment, we test a light-touch policy to reduce stereotyping and find significant effects on students’ intentions about what to study as well as the classes and majors they enroll in.</jats:p>",
-      "doi": "10.1093/qje/qjag031",
-      "url": "https://doi.org/10.1093/qje/qjag031"
     }
   ]
 }
