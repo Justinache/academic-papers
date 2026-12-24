@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T08:17:17.980Z",
-  "count": 496,
+  "lastUpdated": "2026-12-24T08:17:47.395Z",
+  "count": 498,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -121,6 +121,46 @@
       "abstract": "",
       "doi": "10.1016/j.jfineco.2026.104418",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104418"
+    },
+    {
+      "title": "The Macroeconomic Dynamics of Labor Market Policies",
+      "authors": "Erik Hurst, Patrick J. Kehoe, Elena Pastorino, Thomas Winberry",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-12-21",
+      "abstract": "",
+      "doi": "10.1086/743915",
+      "url": "https://doi.org/10.1086/743915"
+    },
+    {
+      "title": "Breaking the Spiral of Silence",
+      "authors": "Yuen Ho, Yihong Huang",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-12-16",
+      "abstract": "",
+      "doi": "10.1086/745388",
+      "url": "https://doi.org/10.1086/745388"
+    },
+    {
+      "title": "College Application Mistakes and the Design of Information Policies at Scale",
+      "authors": "Tomas Larroucau, Ignacio Rios, Anaïs Fabre, Christopher Neilson",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-12-16",
+      "abstract": "",
+      "doi": "10.1086/745387",
+      "url": "https://doi.org/10.1086/745387"
+    },
+    {
+      "title": "Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates",
+      "authors": "Christian Hellwig, Nicolas Werquin",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-12-15",
+      "abstract": "",
+      "doi": "10.1086/743901",
+      "url": "https://doi.org/10.1086/743901"
     },
     {
       "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
@@ -993,16 +1033,6 @@
       "url": "https://doi.org/10.1086/745091"
     },
     {
-      "title": "How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis",
-      "authors": "Thomas G. Wollmann",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-11-19",
-      "abstract": "",
-      "doi": "10.1086/743329",
-      "url": "https://doi.org/10.1086/743329"
-    },
-    {
       "title": "Intermediate Input Prices and the Labor Share",
       "authors": "Juanma Castro-Vincenzi, Benny Kleinman",
       "journal": "Journal of Political Economy",
@@ -1241,6 +1271,16 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We propose and examine a novel mechanism whereby holdings of dollar assets by foreign institutions can have a large, unexpected impact on foreign Treasury yields in crisis periods. Non‐U.S. institutions hold substantial dollar assets and hedge dollar exposures by selling dollars forward. In crisis periods, the dollar appreciates against other currencies. To meet margin calls on foreign exchange (FX) hedging positions, traditionally passive institutions liquidate domestic safe assets to raise cash. We show that during the recent COVID crisis, U.K. institutions with substantial dollar holdings and FX hedging positions sold large amounts of gilts, contributing significantly to the observed gilt yield spike.</jats:p>",
       "doi": "10.1111/jofi.70097",
       "url": "https://doi.org/10.1111/jofi.70097"
+    },
+    {
+      "title": "How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis",
+      "authors": "Thomas G. Wollmann",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1086/743329",
+      "url": "https://doi.org/10.1086/743329"
     },
     {
       "title": "Technological investment and accounting: A demand-side perspective on labor markets and enrollments",
@@ -1767,10 +1807,60 @@
       "authors": "Nicola Persico",
       "journal": "Journal of Political Economy",
       "field": "Economics",
-      "date": "2026-10-30",
+      "date": "2026-11-01",
       "abstract": "",
       "doi": "10.1086/743332",
       "url": "https://doi.org/10.1086/743332"
+    },
+    {
+      "title": "Political Parties as Drivers of US Polarization: 1927–2018",
+      "authors": "Nathan Canen, Chad Kendall, Francesco Trebbi",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1086/743333",
+      "url": "https://doi.org/10.1086/743333"
+    },
+    {
+      "title": "Safe Spaces: Shelters or Tribes?",
+      "authors": "Jean Tirole",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1086/743388",
+      "url": "https://doi.org/10.1086/743388"
+    },
+    {
+      "title": "From Heterogeneous Firms to Heterogeneous Trade Elasticities: The Aggregate Implications of Firm Export Decisions",
+      "authors": "Rodrigo Adão, Costas Arkolakis, Sharat Ganapati",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1086/743331",
+      "url": "https://doi.org/10.1086/743331"
+    },
+    {
+      "title": "Can Gifted Education Help Higher-Ability Boys from Disadvantaged Backgrounds?",
+      "authors": "David Card, Eric Chyn, Laura Giuliano",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1086/743389",
+      "url": "https://doi.org/10.1086/743389"
+    },
+    {
+      "title": "The Demand for Mobility: Evidence from an Experiment with Uber Riders",
+      "authors": "Peter Christensen, Gustavo Nino, Adam Osman",
+      "journal": "Journal of Political Economy",
+      "field": "Economics",
+      "date": "2026-11-01",
+      "abstract": "",
+      "doi": "10.1086/743387",
+      "url": "https://doi.org/10.1086/743387"
     },
     {
       "title": "The Evolution of the Market for Corporate Control",
@@ -1793,16 +1883,6 @@
       "url": "https://doi.org/10.1093/qje/qjag050"
     },
     {
-      "title": "Political Parties as Drivers of US Polarization: 1927–2018",
-      "authors": "Nathan Canen, Chad Kendall, Francesco Trebbi",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-10-29",
-      "abstract": "",
-      "doi": "10.1086/743333",
-      "url": "https://doi.org/10.1086/743333"
-    },
-    {
       "title": "Do Experimental Asset Market Results Replicate? High‐Powered Preregistered Replications of 17 Key Results",
       "authors": "Christoph Huber, Felix Holzmeister, Magnus Johannesson, Christian König‐kersting, Anna Dreber, Jürgen Huber, Michael Kirchler",
       "journal": "Journal of Finance",
@@ -1823,26 +1903,6 @@
       "url": "https://doi.org/10.1093/rfs/hhag094"
     },
     {
-      "title": "Safe Spaces: Shelters or Tribes?",
-      "authors": "Jean Tirole",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-10-27",
-      "abstract": "",
-      "doi": "10.1086/743388",
-      "url": "https://doi.org/10.1086/743388"
-    },
-    {
-      "title": "From Heterogeneous Firms to Heterogeneous Trade Elasticities: The Aggregate Implications of Firm Export Decisions",
-      "authors": "Rodrigo Adão, Costas Arkolakis, Sharat Ganapati",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-10-23",
-      "abstract": "",
-      "doi": "10.1086/743331",
-      "url": "https://doi.org/10.1086/743331"
-    },
-    {
       "title": "The Rise of Alternatives",
       "authors": "Juliane Begenau, Pauline Liang, Emil Siriwardane",
       "journal": "Review of Financial Studies",
@@ -1851,16 +1911,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Since the 2000s, U.S. public pension funds have actively shifted their risky investments away from public equities and toward alternative assets like private equity and hedge funds—some much more than others. We explore a range of possible explanations for these trends and argue that beliefs about the risk-adjusted return of alternatives have played a central role. Pension beliefs are shaped by investment consultants, peers, and experience in the 1990s. Other demand-side channels related to risk-seeking motives, spending needs, and fund governance have weaker empirical support. We also consider supply-side factors and agency interpretations of the data.</jats:p>",
       "doi": "10.1093/rfs/hhag091",
       "url": "https://doi.org/10.1093/rfs/hhag091"
-    },
-    {
-      "title": "Can Gifted Education Help Higher-Ability Boys from Disadvantaged Backgrounds?",
-      "authors": "David Card, Eric Chyn, Laura Giuliano",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-10-22",
-      "abstract": "",
-      "doi": "10.1086/743389",
-      "url": "https://doi.org/10.1086/743389"
     },
     {
       "title": "Optimal Flood Insurance in a Second-Best World: Fiscal Spillovers, Reclassification Risk, and Moral Hazard",
@@ -1961,16 +2011,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We develop a model to study the efficiency of socially responsible investing (SRI) as a mechanism to control firms' externalities. When SRI is not too popular, responsible investors favor strategies that lead to a concentration of SRI in a subset of firms in the economy. This concentration can mitigate coordination issues in adopting green technologies, but it can also crowd out the green investments of excluded firms and increase the price of green products. In equilibrium, responsible investors continue to favor concentration even as SRI becomes more popular, and concentrate the most when concentration is least desirable.</jats:p>",
       "doi": "10.1111/jofi.70082",
       "url": "https://doi.org/10.1111/jofi.70082"
-    },
-    {
-      "title": "The Demand for Mobility: Evidence from an Experiment with Uber Riders",
-      "authors": "Peter Christensen, Gustavo Nino, Adam Osman",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-10-13",
-      "abstract": "",
-      "doi": "10.1086/743387",
-      "url": "https://doi.org/10.1086/743387"
     },
     {
       "title": "Firm Heterogeneity and the Impact of Immigration: Evidence from German Establishments",
@@ -3581,26 +3621,6 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We examine the work of the International Accounting Standards Board (IASB) on accounting for carbon emission allowances. Despite commencing work in 2002, no accounting standard or guidance has been put in place to date. To understand how a standard-setter defends its legitimacy while not settling this important financial accounting issue, we conduct a qualitative case study of over two decades of archival materials. We investigate nonproduction of a standard as a means for the IASB to protect legitimacy in circumstances where standardization would leave it open to controversy and resistance. Building on institutional research on communication, we show how nonproduction unfolds through four communicative patterns: commitment signaling, equivocal messaging, conveying complexity, and downplaying urgency. Our study provides new insights into how standard-setters navigate difficult-to-settle accounting issues of wide public concern. It also shows how communication shields standard-setters’ legitimacy by prolonging stakeholder engagement and postponing closure on a contentious accounting issue.</jats:p>",
       "doi": "10.2308/tar-2025-0166",
       "url": "https://doi.org/10.2308/tar-2025-0166"
-    },
-    {
-      "title": "The Macroeconomic Dynamics of Labor Market Polices",
-      "authors": "Erik G. Hurst, Patrick Kehoe, Elena Pastorino, Thomas Winberry",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-08-31",
-      "abstract": "",
-      "doi": "10.1086/743915",
-      "url": "https://doi.org/10.1086/743915"
-    },
-    {
-      "title": "Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates",
-      "authors": "Christian Hellwig, Nicolas Werquin",
-      "journal": "Journal of Political Economy",
-      "field": "Economics",
-      "date": "2026-08-31",
-      "abstract": "",
-      "doi": "10.1086/743901",
-      "url": "https://doi.org/10.1086/743901"
     },
     {
       "title": "Long Rates, Life Insurers, and Credit Spreads",
