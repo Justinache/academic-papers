@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T08:17:47.395Z",
-  "count": 498,
+  "lastUpdated": "2026-12-25T08:32:36.899Z",
+  "count": 497,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -4971,16 +4971,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We show that positive flows to active mutual funds with high recent returns partially reverse at longer horizons. This outcome is robust across a broad range of alternative specifications. Reversal occurs from greater outflows associated with high prior returns, not reduced inflows. We test theories to explain the reversal: investment life cycles, tax loss selling, and a behavioral “disappointment” hypothesis based on investors’ overreaction to positive returns. While both tax loss selling and short investor life cycles can contribute, the evidence supports a role for investor disappointment, whereby investors redeem their capital when return performance fails to meet expectations.</jats:p>",
       "doi": "10.1093/rfs/hhag059",
       "url": "https://doi.org/10.1093/rfs/hhag059"
-    },
-    {
-      "title": "Twin Defaults and Bank Capital Requirements",
-      "authors": "Caterina Mendicino, Kalin Nikolov, Juan Rubio‐ramirez, Javier Suarez, Dominik Supera",
-      "journal": "Journal of Finance",
-      "field": "Finance",
-      "date": "2026-06-25",
-      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    We examine optimal capital requirements in a quantitative general equilibrium model with banks exposed to nondiversifiable borrower default risk. Contrary to standard models of bank default risk, our framework captures the limited upside, but significant downside risk of loan portfolio returns. This helps to reproduce the frequency and severity of\n                    <jats:italic>twin defaults</jats:italic>\n                    : simultaneously high firm and bank defaults. Hence, the optimal bank capital requirement, which trades off a lower frequency of twin defaults against restricting credit provision, is higher than under default risk models which underestimate the impact of borrower default on bank solvency.\n                  </jats:p>",
-      "doi": "10.1111/jofi.70058",
-      "url": "https://doi.org/10.1111/jofi.70058"
     }
   ]
 }
