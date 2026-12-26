@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T08:32:36.899Z",
-  "count": 497,
+  "lastUpdated": "2026-12-26T08:07:30.851Z",
+  "count": 496,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -4961,16 +4961,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the interaction between firms, which can invest in green technologies, and a government, which can impose emission caps but has limited commitment power. Investment in green technologies generates innovation spillovers, reducing the cost of further investments. Spillovers generate intertemporal strategic complementarities between firms and government, and equilibrium multiplicity. In a “green equilibrium”, firms, anticipating caps, invest in green technologies, which reduces the cost of further investment, making the government willing to cap emissions. In a “brown equilibrium”, firms, anticipating no caps, don’t invest, so green technologies remain costly and the government gives up on emission caps.</jats:p>",
       "doi": "10.1093/rfs/hhag060",
       "url": "https://doi.org/10.1093/rfs/hhag060"
-    },
-    {
-      "title": "Mutual Fund Flows at Long Horizons",
-      "authors": "Hendrik Bessembinder, Shuaiyu Chen, Michael J Cooper, Jinming Xue, Feng Zhang",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-26",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We show that positive flows to active mutual funds with high recent returns partially reverse at longer horizons. This outcome is robust across a broad range of alternative specifications. Reversal occurs from greater outflows associated with high prior returns, not reduced inflows. We test theories to explain the reversal: investment life cycles, tax loss selling, and a behavioral “disappointment” hypothesis based on investors’ overreaction to positive returns. While both tax loss selling and short investor life cycles can contribute, the evidence supports a role for investor disappointment, whereby investors redeem their capital when return performance fails to meet expectations.</jats:p>",
-      "doi": "10.1093/rfs/hhag059",
-      "url": "https://doi.org/10.1093/rfs/hhag059"
     }
   ]
 }
