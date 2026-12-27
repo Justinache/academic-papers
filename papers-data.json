@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T08:07:30.851Z",
-  "count": 496,
+  "lastUpdated": "2026-12-27T08:10:31.414Z",
+  "count": 500,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -901,6 +901,56 @@
       "abstract": "",
       "doi": "10.1016/j.jacceco.2026.101972",
       "url": "https://doi.org/10.1016/j.jacceco.2026.101972"
+    },
+    {
+      "title": "The Accounting Talent Pipeline Decline and Audit Firm Recruiting Patterns",
+      "authors": "Jaehan Ahn, Rani Hoitash, Udi Hoitash, Eric Krause",
+      "journal": "The Accounting Review",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We document shifts in the supply of accounting graduates across United States regions and examine how audit firms adapted their recruiting strategies in response. Using granular data from Revelio Labs, we identify accounting graduates, their universities, and the audit offices that hire them. We find substantial heterogeneity in both graduate supply trends and recruiting patterns. Without corresponding decreases in demand for auditors, firms increased recruiting from nontarget universities as the supply of graduates contracted. Recruiting shifts varied by audit firm size, market size, and regional graduate trends, with offices in smaller cities experiencing larger adjustments. As an exploratory extension, we develop a measure of recruiting shifts and find evidence consistent with positive associations between these shifts and both the likelihood of misstatement and audit fees. Overall, this study provides evidence on how labor supply fluctuations shape recruiting strategies, highlighting the importance of understanding how firms respond to labor market uncertainty.</jats:p>",
+      "doi": "10.2308/tar-2024-0650",
+      "url": "https://doi.org/10.2308/tar-2024-0650"
+    },
+    {
+      "title": "Customer Relative Performance Evaluation",
+      "authors": "Mary Ellen Carter, Jen Choi, Karen L. Sedatole",
+      "journal": "The Accounting Review",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We document evidence of customer relative performance evaluation (“customer RPE”), distinct from, and incremental to, industry peer RPE documented in prior research, as a mechanism for improving risk-sharing in CEO incentive contracts. We further examine the tradeoffs firms face when selecting a specific customer as an RPE peer. Firms are more likely to choose a customer that provides greater risk-sharing benefits. But this effect is mitigated when the expected costs of losing a customer are higher. Our study is the first to provide evidence of RPE filtering out factors unique to the firm’s downstream trading relationships, broadening our understanding of RPE and the selection of RPE peers outside a firm’s industry.</jats:p>\n                  <jats:p>Data Availability: Data are available from the public sources cited in the text.</jats:p>\n                  <jats:p>JEL Classifications: M10; M12; M40; M41; M52.</jats:p>",
+      "doi": "10.2308/tar-2023-0733",
+      "url": "https://doi.org/10.2308/tar-2023-0733"
+    },
+    {
+      "title": "Navigating Credibility in Unregulated Assurance Markets",
+      "authors": "Conor Clune",
+      "journal": "The Accounting Review",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This study investigates how credibility is navigated in unregulated assurance markets. I examine how assurance users engage with traceability—the processes through which selected representations of prior evaluation become observable and connectable—to judge whether assurance outputs can be relied upon for exchange. Drawing on semi-structured interviews with buyers and sellers in the autograph memorabilia market, I show that users encounter multiple, coexisting traces that indicate who is credible, what counts as evidence, and how current evaluations relate to prior assessment. These traces create fragmented visibility, where competing claims to credibility become available without converging into a stable basis for judgment. I reveal how users respond through trace assembly, prioritizing, relating, and interpreting traces to form provisional credibility judgments that provide sufficient comfort for action. Overall, the findings show how credibility can be sustained through users’ engagement with competing evaluations, even as inconsistency, skepticism, and the possibility of deception persist.</jats:p>\n                  <jats:p>Data Availability: The data supporting the findings of this study are not publicly available due to participant confidentiality and privacy agreements established under the author’s ethics approval.</jats:p>",
+      "doi": "10.2308/tar-2025-0692",
+      "url": "https://doi.org/10.2308/tar-2025-0692"
+    },
+    {
+      "title": "The Dynamic Effects of Demand and Supply Disturbances on the Aggregate Earnings-Returns Relation",
+      "authors": "Ahmed M. Abdalla, Jose M. Carabias",
+      "journal": "The Accounting Review",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>This paper provides new insights into the aggregate earnings-returns relation consistent with demand and supply dynamics. By decomposing aggregate earnings into demand and supply components, we find that demand disturbances, which are associated with higher output and interest rates, explain the pre-2000 negative aggregate earnings-returns relation, whereas supply disturbances, which are associated with higher output but lower interest rates, explain the shift to a positive relation post-2000. Our evidence suggests two plausible mechanisms underpinning this transition: an information and communication technology capital mechanism associated with the increased importance of supply disturbances in earnings relative to demand disturbances, and a monetary policy transmission mechanism that conditions the pricing of demand disturbances in earnings. Overall, the paper identifies fundamental economic sources of variation in aggregate earnings that help explain variation in aggregate returns, thereby offering a reconciliation of several stylized facts in the literature.</jats:p>\n                  <jats:p>Data Availability: Data are available from the sources identified in the text.</jats:p>\n                  <jats:p>JEL Classifications: E10; E32; E44; G12; M41.</jats:p>",
+      "doi": "10.2308/tar-2024-0724",
+      "url": "https://doi.org/10.2308/tar-2024-0724"
+    },
+    {
+      "title": "Regulating Insider Trading Through Delay and Disclosure: Evidence from Rule 10b5-1 Reform",
+      "authors": "Francois Brochet, Erin Henry, Ying Huang, Alan Jagolinzer, Caleb Rawson",
+      "journal": "The Accounting Review",
+      "field": "Accounting",
+      "date": "2026-12-01",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>In 2022, the SEC amended Rule 10b5-1 governing pre-scheduled insider trading plans. Prompted by concerns about opportunistic trading, the reforms introduced enhanced disclosure requirements, mandatory cooling-off periods, and restrictions on plan design and execution. We examine how firms and insiders responded to the amendments, including whether they continued to use Rule 10b5-1 plans and how the economic benefits of trading under those plans changed. We find strong evidence of compliance with the amendments. Furthermore, both firms and insiders reduce their use of Rule 10b5-1 plans following reform. Aggregate insider trading profits decline, particularly among firms with previously opaque Rule 10b5-1 disclosure practices and those with trading practices targeted by the amendments. These declines are driven primarily by reduced trading volume rather than lower post-trade abnormal returns. Our findings suggest that the amendments are associated with reductions in opportunistic Rule 10b5-1 trading and with a broader decline in Rule 10b5-1 use.</jats:p>\n                  <jats:p>Data Availability: Data are available from the sources cited in the paper.</jats:p>\n                  <jats:p>JEL Classifications: D80; G14; G18; G30; G38.</jats:p>",
+      "doi": "10.2308/tar-2025-0484",
+      "url": "https://doi.org/10.2308/tar-2025-0484"
     },
     {
       "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
@@ -4951,16 +5001,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Numerous trading strategies examined in options research exhibit remarkably high mean returns and Sharpe ratios. We show some of these seemingly “good deals” are due to look-ahead biases. These biases stem from using information unavailable at the portfolio formation time to filter out observations suspected of being noisy or erroneous. Our results suggest that elevated Sharpe ratios may serve as potential indicators of such look-ahead biases. Furthermore, deviating from previous literature findings, we show that illiquidity is not strongly priced in stock options and that only a small set of stock characteristics are in fact associated with option expected returns.</jats:p>",
       "doi": "10.1093/rfs/hhag061",
       "url": "https://doi.org/10.1093/rfs/hhag061"
-    },
-    {
-      "title": "Emission Caps and Investment in Green Technologies",
-      "authors": "Bruno Biais, Augustin Landier",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-27",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the interaction between firms, which can invest in green technologies, and a government, which can impose emission caps but has limited commitment power. Investment in green technologies generates innovation spillovers, reducing the cost of further investments. Spillovers generate intertemporal strategic complementarities between firms and government, and equilibrium multiplicity. In a “green equilibrium”, firms, anticipating caps, invest in green technologies, which reduces the cost of further investment, making the government willing to cap emissions. In a “brown equilibrium”, firms, anticipating no caps, don’t invest, so green technologies remain costly and the government gives up on emission caps.</jats:p>",
-      "doi": "10.1093/rfs/hhag060",
-      "url": "https://doi.org/10.1093/rfs/hhag060"
     }
   ]
 }
