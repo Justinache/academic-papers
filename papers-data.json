@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T09:19:37.845Z",
-  "count": 500,
+  "lastUpdated": "2026-12-29T09:04:15.149Z",
+  "count": 502,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -121,6 +121,26 @@
       "abstract": "",
       "doi": "10.1016/j.jfineco.2026.104418",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104418"
+    },
+    {
+      "title": "How Tariffs Affect Trade Deficits",
+      "authors": "Iván Werning, Arnaud Costinot",
+      "journal": "Quarterly Journal of Economics",
+      "field": "Economics",
+      "date": "2026-12-23",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the positive (not normative) effect of a permanent import tariff on trade deficits. We consider a two-period trade model with general preferences and technology. We first develop an aggregation result showing one can work with induced preferences over aggregate imports and exports. Our main results provide conditions under which tariffs are neutral as well as conditions under which they reduce deficits. A central theme is that the slope of the static Engel path for aggregate imports and exports is a key determinant of this dynamic question.</jats:p>",
+      "doi": "10.1093/qje/qjag065",
+      "url": "https://doi.org/10.1093/qje/qjag065"
+    },
+    {
+      "title": "Why Are We Conscious? A Social Scientific Explanation",
+      "authors": "Chris Bidner, Patrick Francois",
+      "journal": "Quarterly Journal of Economics",
+      "field": "Economics",
+      "date": "2026-12-23",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the study of equilibrium incentives governing the interaction of individuals. We formalize the notion of consciousness and show how it can emerge under specific conditions, despite having no effect on production, because of its social role in the process of securing desirable partners. The theory has novel empirical predictions that we examine, implications for animal consciousness, and implications for the emergence of conscious AIs.</jats:p>",
+      "doi": "10.1093/qje/qjag066",
+      "url": "https://doi.org/10.1093/qje/qjag066"
     },
     {
       "title": "The Macroeconomic Dynamics of Labor Market Policies",
@@ -1218,7 +1238,7 @@
       "journal": "Quarterly Journal of Economics",
       "field": "Economics",
       "date": "2026-11-11",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Germany experienced a sharp rise in wage inequality over the two decades leading up to the Great Recession. However, a remarkable trend reversal occurred in 2010—well before the introduction of the minimum wage in 2015—when wages at the bottom of the distribution began to grow more rapidly than those higher up. This paper attributes the reversal to an increasingly tight labor market after the Great Recession, supported by strong domestic demand, and operating through several interrelated and mutually reinforcing channels. Consistent with this hypothesis, job-to-job transition rates and between-job wage growth rose markedly after the recession, especially for workers at the lower rungs of the job ladder. Concurrently, workers increasingly moved from low-paying to higher-paying firms, compressing the worker-weighted distribution of firm wage premia. Tighter labor markets also reduced assortative matching between workers and firms, lowered the skill premium, and weakened firms’ monopsony power.</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Germany experienced a sharp rise in wage inequality over the two decades leading up to the Great Recession. However, a remarkable trend reversal occurred in 2010—well before the introduction of the minimum wage in 2015—when wages at the bottom of the distribution began to grow more rapidly than those higher up. This article attributes the reversal to an increasingly tight labor market after the Great Recession, supported by strong domestic demand and operating through several interrelated and mutually reinforcing channels. Consistent with this hypothesis, job-to-job transition rates and between-job wage growth rose markedly after the recession, especially for workers at the lower rungs of the job ladder. Concurrently, workers increasingly moved from low-paying to higher-paying firms, compressing the worker-weighted distribution of firm wage premia. Tighter labor markets also reduced assortative matching between workers and firms, lowered the skill premium, and weakened firms’ monopsony power.</jats:p>",
       "doi": "10.1093/qje/qjag057",
       "url": "https://doi.org/10.1093/qje/qjag057"
     },
@@ -1248,7 +1268,7 @@
       "journal": "Quarterly Journal of Economics",
       "field": "Economics",
       "date": "2026-11-10",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This paper uses a range of natural experiments to show how mispricing of climate risk in mortgages and property insurance creates large taxpayer exposures and leads to excess credit flows to risky areas. Our central finding is that the government-sponsored enterprises’ (GSEs) policies for evaluating property insurers are a crucial source of this mispricing. We assemble a comprehensive new dataset on both mortgages and insurance to analyze these dynamics in Florida from 2009-2018. We begin by documenting a breakdown in the quality of insurance provision, with new under-capitalized and under-diversified insurers dominating insurance markets. These fragile insurers have high rates of insolvency, which we show causally increases mortgage defaults after natural disasters. We find that the GSEs’ reliance on third-party ratings of insurers leads them to accept insurance from companies at high risk of insolvency without pricing for it. This creates large taxpayer exposures, with an estimated 25% of the GSEs’ expected losses in Florida coming from insurance fragility. Most starkly, we show that private lenders strategically respond to the GSE mispricing. Mortgage denial rates are sensitive to insurance quality in the jumbo segment where loans are retained, but not in the conforming segment where loans are offloaded to the GSEs. This suggests that, all else equal, fewer conforming mortgages would have been originated if lenders screened insurance fragility as they do in jumbos.</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This article uses a range of natural experiments to show how mispricing of climate risk in mortgages and property insurance creates large taxpayer exposures and leads to excess credit flows to risky areas. Our central finding is that the government-sponsored enterprises’ (GSEs) policies for evaluating property insurers are a crucial source of this mispricing. We assemble a comprehensive new data set on both mortgages and insurance to analyze these dynamics in Florida from 2009 to 2018. We begin by documenting a breakdown in the quality of insurance provision, with new undercapitalized and underdiversified insurers dominating insurance markets. These fragile insurers have high rates of insolvency, which we show causally increases mortgage defaults after natural disasters. We find that the GSEs’ reliance on third-party ratings of insurers leads them to accept insurance from companies at high risk of insolvency without pricing for it. This creates large taxpayer exposures, with an estimated 25% of the GSEs’ expected losses in Florida coming from insurance fragility. Most starkly, we show that private lenders strategically respond to the GSE mispricing. Mortgage denial rates are sensitive to insurance quality in the jumbo segment where loans are retained, but not in the conforming segment where loans are offloaded to the GSEs. This suggests that all else equal, fewer conforming mortgages would have been originated if lenders screened insurance fragility as they do in jumbos.</jats:p>",
       "doi": "10.1093/qje/qjag053",
       "url": "https://doi.org/10.1093/qje/qjag053"
     },
@@ -1263,12 +1283,12 @@
       "url": "https://doi.org/10.1111/jofi.70096"
     },
     {
-      "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data",
+      "title": "Why do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data",
       "authors": "Pierre-Loup Beauregard, Thomas Lemieux, Derek Messacar, Raffaele Saggio",
       "journal": "Quarterly Journal of Economics",
       "field": "Economics",
       "date": "2026-11-05",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We use Canadian matched employer-employee data to assess the sources of the union pay premium. After controlling for worker heterogeneity using the two-way fixed effects approach of Abowd, Kramarz, and Margolis (AKM), we find that unionized firms pay about 15 log points more than non-unionized firms. Forty percent of this gap is linked to productivity differences between unionized and non-unionized firms as measured by value added per worker. The remaining gap reflects unions’ ability to extract more rents for workers. Our estimates imply that unions raise pay among unionized workers by around 9 log points, with considerable heterogeneity by industry and firm birth cohorts. The union effect grows to about 11 log points in an extension of the AKM approach where unions also affect the returns to unobservable worker characteristics.</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We use Canadian matched employer-employee data to assess the sources of the union pay premium. After controlling for worker heterogeneity using the two-way fixed effects approach of Abowd, Kramarz, and Margolis (AKM), we find that unionized firms pay about 15 log points more than nonunionized firms. Forty percent of this gap is linked to productivity differences between unionized and nonunionized firms as measured by value added per worker. The remaining gap reflects unions’ ability to extract more rents for workers. Our estimates imply that unions raise pay among unionized workers by around 9 log points, with considerable heterogeneity by industry and firm birth cohorts. The union effect grows to about 11 log points in an extension of the AKM approach where unions also affect the returns to unobservable worker characteristics.</jats:p>",
       "doi": "10.1093/qje/qjag054",
       "url": "https://doi.org/10.1093/qje/qjag054"
     },
