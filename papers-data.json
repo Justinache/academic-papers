@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T09:04:15.149Z",
+  "lastUpdated": "2026-12-30T08:58:27.531Z",
   "count": 502,
   "papers": [
     {
@@ -171,6 +171,16 @@
       "abstract": "",
       "doi": "10.1086/745387",
       "url": "https://doi.org/10.1086/745387"
+    },
+    {
+      "title": "In the Room Where It Happens: A Field Study of Corporate Tax Lobbying",
+      "authors": "Erik L. Beardsley, William A. Ciconte, Christie Hayne, Benjamin Osswald",
+      "journal": "Journal of Accounting Research",
+      "field": "Accounting",
+      "date": "2026-12-16",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Prior literature reports that lobbying yields substantial economic returns, and in publicly available data, tax‐related lobbying consistently ranks among corporations’ top policy issues. Lobbying research typically relies on mandatory spending disclosures, but such data cannot capture the decisions and strategies underlying lobbying activities. We therefore employ a qualitative approach developed through the registered report process. We interview 44 senior tax executives from public and private corporations and 10 professionals from the tax lobbying ecosystem, including trade organizations, government affairs functions, and lobbying firms. These interviews provide novel insights that open the “black box” of tax‐related lobbying. We illuminate the organizational processes underlying tax lobbying, including why firms sometimes choose not to lobby, with respondents citing reasons such as limited materiality, reputation concerns, and resource constraints. Further, we identify the roles of corporate taxpayers, including educators, relationship managers, mobilizers, and de facto legislators involved in shaping legislative and regulatory policy.</jats:p>",
+      "doi": "10.1111/1475-679x.70098",
+      "url": "https://doi.org/10.1111/1475-679x.70098"
     },
     {
       "title": "Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates",
@@ -5011,16 +5021,6 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>If unions raise worker wages, who pays? We provide a comprehensive assessment of firm responses to increased unionization, using changes in the tax deductibility of union dues in Norway as a quasi-exogenous source of variation in firm-level union density. In the average private sector firm, higher union density raises labor costs and leads firms to contract employment and production, lowering profits without increasing the labor share. The incidence is shared: consumers bear part of the cost through higher prices, shareholders through lower profits, and the remainder is offset by productivity improvements. The total wage bill falls, with losses concentrated among less attached “outsider” workers. Firm responses vary systematically by the degree of market competition. In manufacturing, where firms operate in less competitive product and labor markets, the response is reversed: the average firm expands employment and production, reduces labor markdowns, and does not experience profit declines. Instead, higher labor costs are largely passed on to consumers through higher prices, with the remainder offset by productivity gains. Workers benefit as both wages and employment rise. These patterns suggest that unions can offset employer monopsony power and that firm responses—and therefore who ultimately bears the cost—depend importantly on market structure. Overall, unionization in this setting primarily redistributes from consumers rather than shareholders and has effects that differ sharply across firms, including a reallocation toward larger and more productive firms. We rationalize these patterns using a partial-equilibrium model of union bargaining with product- and labor-market power.</jats:p>",
       "doi": "10.1093/qje/qjag034",
       "url": "https://doi.org/10.1093/qje/qjag034"
-    },
-    {
-      "title": "Too Good to Be True: Look-Ahead Bias in Empirical Options Research",
-      "authors": "Jefferson Duarte, Christopher S Jones, Mehdi Khorram, Haitao Mo, Junbo L Wang",
-      "journal": "Review of Financial Studies",
-      "field": "Finance",
-      "date": "2026-06-30",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Numerous trading strategies examined in options research exhibit remarkably high mean returns and Sharpe ratios. We show some of these seemingly “good deals” are due to look-ahead biases. These biases stem from using information unavailable at the portfolio formation time to filter out observations suspected of being noisy or erroneous. Our results suggest that elevated Sharpe ratios may serve as potential indicators of such look-ahead biases. Furthermore, deviating from previous literature findings, we show that illiquidity is not strongly priced in stock options and that only a small set of stock characteristics are in fact associated with option expected returns.</jats:p>",
-      "doi": "10.1093/rfs/hhag061",
-      "url": "https://doi.org/10.1093/rfs/hhag061"
     }
   ]
 }
