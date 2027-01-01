@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T08:56:30.548Z",
-  "count": 472,
+  "lastUpdated": "2027-01-01T09:16:42.740Z",
+  "count": 500,
   "papers": [
     {
       "title": "The role of financial markets in the unraveling of credit",
@@ -123,6 +123,106 @@
       "url": "https://doi.org/10.1016/j.jfineco.2026.104418"
     },
     {
+      "title": "Associative Networks in Decision-Making",
+      "authors": "Jiangtao Li, Rui Tang, Mu Zhang",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustrate how associative links serve as a strategic variable in applications such as branding, imitation, and platform design. (JEL D11, D21, D85, D91, M31, M37)</jats:p>",
+      "doi": "10.1257/aer.20250578",
+      "url": "https://doi.org/10.1257/aer.20250578"
+    },
+    {
+      "title": "Self-Selection and the Diminishing Returns of Research",
+      "authors": "Lorenz K.F. Ekerdt, Kai-Jie Wu",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960 – 2021 US microdata, we find that this composition effect has lowered average researcher ability by between 37 and 53 percent, depending on specification. Adjusting for efficiency units attenuates the decline in researcher productivity by the same proportion, implying significant upward revisions in long-run growth predicted by a broad class of growth models. (JEL I23, J22, J24, O31, O47)</jats:p>",
+      "doi": "10.1257/aer.20241592",
+      "url": "https://doi.org/10.1257/aer.20241592"
+    },
+    {
+      "title": "The Contribution of High-Skilled Immigrants to Innovation in the United States",
+      "authors": "Shai Bernstein, Rebecca Diamond, Abhisit Jiranaphawiboon, Timothy McQuade, Beatriz Pousada",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>We characterize the contribution of immigrants to US innovation. Leveraging new data, we use age of SSN assignment to identify immigrant status. Immigrants represent 16 percent of inventors, but authored 23 percent of patents. Immigrant inventors contribute to knowledge diffusion across borders. They disproportionately rely on foreign technologies and inventor collaborations. Using variation from premature inventor deaths, we find immigrant inventors create stronger innovation productivity spillovers on their collaborators, as compared to US-born inventors. A simple model implies immigrants are responsible for 32 percent of aggregate innovation, over half of which is due to human capital externalities on US-born collaborators. (JEL J15, J24, J82, O31, O33, O34)</jats:p>",
+      "doi": "10.1257/aer.20230421",
+      "url": "https://doi.org/10.1257/aer.20230421"
+    },
+    {
+      "title": "Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark",
+      "authors": "Daron Acemoglu, Alex Xi He, Daniel le Maire",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)</jats:p>",
+      "doi": "10.1257/aer.20231640",
+      "url": "https://doi.org/10.1257/aer.20231640"
+    },
+    {
+      "title": "Refugee Return and Conflict: Evidence from a Natural Experiment",
+      "authors": "Christopher W. Blair, David Van Dijcke, Austin L. Wright",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict. (JEL D74, I38, O15, O17, R23, Z13)</jats:p>",
+      "doi": "10.1257/aer.20221434",
+      "url": "https://doi.org/10.1257/aer.20221434"
+    },
+    {
+      "title": "Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment",
+      "authors": "Klaus M. Miller, Navdeep S. Sahni, Avner Strulov-Shlain",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sophistication limits the firm from exploiting their behavioral limitations. (JEL C93, D12, D91, L82)</jats:p>",
+      "doi": "10.1257/aer.20230557",
+      "url": "https://doi.org/10.1257/aer.20230557"
+    },
+    {
+      "title": "Myths, Morals, and Movies",
+      "authors": "Stelios Michalopoulos, Christopher Rauh",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch modern adaptations of stories passed down from our ancestors on the big screen reinforces cultural identity. (JEL C45, D91, L82, Z11, Z13)</jats:p>",
+      "doi": "10.1257/aer.20240410",
+      "url": "https://doi.org/10.1257/aer.20240410"
+    },
+    {
+      "title": "Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy",
+      "authors": "Julian di Giovanni, Manuel García-Santana, Priit Jeenas, Enrique Moral-Benito, Josep Pijoan-Mas",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP. The findings highlight how procurement design influences aggregate outcomes through firm-level financial frictions and reallocation dynamics. (JEL D22, E22, E23, G32, H57, L25)</jats:p>",
+      "doi": "10.1257/aer.20240108",
+      "url": "https://doi.org/10.1257/aer.20240108"
+    },
+    {
+      "title": "Quota Adjustment Process",
+      "authors": "Taro Kumano, Morimitsu Kurino",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has been successfully implemented at the University of Tsukuba in Japan since 2021. (JEL C78, D47, I23, I28)</jats:p>",
+      "doi": "10.1257/aer.20221562",
+      "url": "https://doi.org/10.1257/aer.20221562"
+    },
+    {
+      "title": "The Long-Run Effect of Air Pollution on Survival",
+      "authors": "Tatyana Deryugina, Julian Reif",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2027-01-01",
+      "abstract": "<jats:p>Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue after the first 50 years of life. (JEL I12, Q51, Q53, Q54)</jats:p>",
+      "doi": "10.1257/aer.20240584",
+      "url": "https://doi.org/10.1257/aer.20240584"
+    },
+    {
       "title": "How Tariffs Affect Trade Deficits",
       "authors": "Iván Werning, Arnaud Costinot",
       "journal": "Quarterly Journal of Economics",
@@ -143,6 +243,16 @@
       "url": "https://doi.org/10.1093/qje/qjag066"
     },
     {
+      "title": "0DTE Option Pricing",
+      "authors": "Federico M. Bandi, Nicola Fusari, Roberto Renò",
+      "journal": "Journal of Finance",
+      "field": "Finance",
+      "date": "2026-12-23",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in closed form. We document significant improvements in the pricing and hedging of zero‐days‐to‐expiry (0DTE) options as compared to state‐of‐the‐art models. By estimating structurally 0DTE‐based return and variance risk premia, we also offer suggestive evidence of nearly instantaneous predictability.</jats:p>",
+      "doi": "10.1111/jofi.70112",
+      "url": "https://doi.org/10.1111/jofi.70112"
+    },
+    {
       "title": "The Macroeconomic Dynamics of Labor Market Policies",
       "authors": "Erik Hurst, Patrick J. Kehoe, Elena Pastorino, Thomas Winberry",
       "journal": "Journal of Political Economy",
@@ -151,6 +261,26 @@
       "abstract": "",
       "doi": "10.1086/743915",
       "url": "https://doi.org/10.1086/743915"
+    },
+    {
+      "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion",
+      "authors": "Sasha Indarte",
+      "journal": "Journal of Finance",
+      "field": "Finance",
+      "date": "2026-12-21",
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer's default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically documents that shared monitors can be an important source of contagion. Exploiting features of early sovereign bond markets (where underwriters acted as monitors of sovereigns) and new bond‐level data on defaults and prices, I find significant contagion: There is an additional 43% pass‐through of a defaulting bond's price decline to nondefaulting bonds when sharing an underwriter.</jats:p>",
+      "doi": "10.1111/jofi.70111",
+      "url": "https://doi.org/10.1111/jofi.70111"
+    },
+    {
+      "title": "Lending by Servicing: Monetary Policy Transmission through Shadow Banks",
+      "authors": "Isha Agarwal, Malin Hu, Raluca A Roman, Keling Zheng",
+      "journal": "Review of Financial Studies",
+      "field": "Finance",
+      "date": "2026-12-21",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We propose a new conceptual framework for monetary policy transmission through shadow banks that highlights the role of mortgage servicing. Mortgage servicing acts as a natural hedge against interest rate shocks: higher rates reduce prepayments, increasing the collateral value of servicing assets and servicing cash flow. Shadow banks with greater servicing exposure can therefore obtain more funding and sustain lending following monetary tightening. This channel is weaker for traditional banks due to their reliance on deposit funding and the capital charge on servicing assets. Our estimates suggest that the servicing channel has dampened monetary policy transmission to aggregate mortgage lending. (JEL E52, G21, G23)</jats:p>",
+      "doi": "10.1093/rfs/hhag111",
+      "url": "https://doi.org/10.1093/rfs/hhag111"
     },
     {
       "title": "Breaking the Spiral of Silence",
@@ -181,6 +311,16 @@
       "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Prior literature reports that lobbying yields substantial economic returns, and in publicly available data, tax‐related lobbying consistently ranks among corporations’ top policy issues. Lobbying research typically relies on mandatory spending disclosures, but such data cannot capture the decisions and strategies underlying lobbying activities. We therefore employ a qualitative approach developed through the registered report process. We interview 44 senior tax executives from public and private corporations and 10 professionals from the tax lobbying ecosystem, including trade organizations, government affairs functions, and lobbying firms. These interviews provide novel insights that open the “black box” of tax‐related lobbying. We illuminate the organizational processes underlying tax lobbying, including why firms sometimes choose not to lobby, with respondents citing reasons such as limited materiality, reputation concerns, and resource constraints. Further, we identify the roles of corporate taxpayers, including educators, relationship managers, mobilizers, and de facto legislators involved in shaping legislative and regulatory policy.</jats:p>",
       "doi": "10.1111/1475-679x.70098",
       "url": "https://doi.org/10.1111/1475-679x.70098"
+    },
+    {
+      "title": "What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets",
+      "authors": "Ling Cen, Yanru Han, Jarrad Harford",
+      "journal": "Review of Financial Studies",
+      "field": "Finance",
+      "date": "2026-12-16",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We provide a generalizable methodology to identify analysts’ topic-specific expertise based on their past earnings conference call questions. When their topic-specific expertise aligns with the content of new information, such expertise leads to more accurate forecasts, more influential stock recommendations, and better career prospects. While analyst expertise diversity improves the ability of prices to reflect future earnings, it discourages buy-side information production and weakens managerial learning from prices.</jats:p>",
+      "doi": "10.1093/rfs/hhag105",
+      "url": "https://doi.org/10.1093/rfs/hhag105"
     },
     {
       "title": "Using Consumption Data to Derive Optimal Top Income and Capital Tax Rates",
@@ -238,7 +378,7 @@
       "journal": "Review of Financial Studies",
       "field": "Finance",
       "date": "2026-12-11",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct investment loss, and substantially adds to the social cost of fraud. (JEL G11, G40, G51, J22)</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct investment loss, and substantially adds to the social cost of fraud.</jats:p>",
       "doi": "10.1093/rfs/hhag110",
       "url": "https://doi.org/10.1093/rfs/hhag110"
     },
@@ -258,7 +398,7 @@
       "journal": "Review of Financial Studies",
       "field": "Finance",
       "date": "2026-12-10",
-      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after controlling for currency and equity risk factors. (JEL F31, G12, G15)</jats:p>",
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after controlling for currency and equity risk factors.</jats:p>",
       "doi": "10.1093/rfs/hhag109",
       "url": "https://doi.org/10.1093/rfs/hhag109"
     },
@@ -4721,6 +4861,146 @@
       "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This article uses labor force surveys from 160 countries to build a new microdatabase on hours worked covering 97% of the world population in cross section. We also construct time series spanning over 20 years in 86 countries. Hours worked per adult slightly decline with GDP per capita but are weakly correlated with development overall. Hours worked by the young (aged 15–19) and elderly (aged 60+) fall with development, driven entirely by growing school attendance and public pension coverage. Hours worked among prime-age adults (aged 20–59) are stable with development but undergo a great gender reshuffling: falling hours per male worker have been exactly offset by increases in female labor force participation in many countries. Labor income taxes are strongly negatively related to hours worked across countries. This correlation is attenuated when controlling for social spending and disappears when further controlling for working hours regulations. Both social spending and working hours regulations are associated with lower hours worked.</jats:p>",
       "doi": "10.1093/qje/qjag030",
       "url": "https://doi.org/10.1093/qje/qjag030"
+    },
+    {
+      "title": "Monetary Policy without Commitment",
+      "authors": "Hassan Afrouzi, Marina Halac, Kenneth Rogoff, Pierre Yared",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>This paper studies the implications of central bank credibility for long-run inflation and inflation dynamics. We introduce central bank lack of commitment into a standard nonlinear New Keynesian economy with sticky-price monopolistically competitive firms. Inflation is driven by the interaction of lack of commitment and the economic environment. We show that long-run inflation increases following an unanticipated permanent increase in the labor wedge or decrease in the elasticity of substitution across varieties. In the transition, inflation overshoots and then gradually declines. Quantitatively, inflation overshooting is persistent, and the welfare loss from lack of commitment relative to inflation targeting is large. (JEL D43, E12, E23, E24, E31, E52, E58)</jats:p>",
+      "doi": "10.1257/aer.20241925",
+      "url": "https://doi.org/10.1257/aer.20241925"
+    },
+    {
+      "title": "Germs in the Family: The Short- and Long-Term Consequences of Intrahousehold Disease Spread",
+      "authors": "N. Meltem Daysal, Hui Ding, Maya Rossin-Slater, Hannes Schwandt",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>Preschool-aged children get sick frequently and spread disease to other family members. Despite the universality of this experience, there is limited causal evidence on the magnitudes and consequences of these externalities, especially for infant siblings with developing immune systems and brains. We show in Danish administrative data that during infancy, younger siblings have two to three times higher hospitalization rates for respiratory conditions than older siblings. We combine birth order and within-municipality variation in respiratory disease prevalence among young children, finding lasting differential impacts of early-life respiratory disease exposure on younger siblings' earnings, educational attainment, chronic respiratory health, and mental health-related outcomes. (JEL D13, D62, I12, J12, J13, J24, J31)</jats:p>",
+      "doi": "10.1257/aer.20231521",
+      "url": "https://doi.org/10.1257/aer.20231521"
+    },
+    {
+      "title": "The Effect of High-Tech Clusters on the Productivity of Top Inventors: Comment",
+      "authors": "Michael Wiebe",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>Moretti (2021) reports a positive elasticity between technology cluster size and patenting, and uses an event study and instrumental variables regressions to justify a causal interpretation. The event study does not use the variation generated by inventors moving across cities, and the instrument is constructed incorrectly due to a coding error. I run a corrected event study and fix the coding error, and find null effects. The reported elasticity may not be causal. (JEL J24, L60, O31, O34, R32)</jats:p>",
+      "doi": "10.1257/aer.20231415",
+      "url": "https://doi.org/10.1257/aer.20231415"
+    },
+    {
+      "title": "Nobel Lecture: Creative Destruction and Economic Growth",
+      "authors": "Peter Howitt",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "",
+      "doi": "10.1257/aer.116.7.2357",
+      "url": "https://doi.org/10.1257/aer.116.7.2357"
+    },
+    {
+      "title": "Self-Fulfilling Fluctuations in HANK Economies",
+      "authors": "Sushant Acharya, Jess Benhabib",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>We show that in heterogeneous agent New Keynesian (HANK) economies with countercyclical risk, the natural interest rate is endogenous and co-moves with output, leaving the economy susceptible to self-fulfilling fluctuations. Unlike in representative agent New Keynesian models, the Taylor principle is not sufficient to guarantee uniqueness of equilibrium in HANK if risk is even mildly countercyclical: Multiple bounded equilibria exist, no matter how strongly monetary policy responds to changes in inflation. For an active monetary policy to eliminate self-fulfilling fluctuations, it must stabilize the endogenous natural rate fluctuations. Alternatively, a passive monetary and active fiscal regime can also eliminate equilibrium multiplicity. (JEL E12, E23, E31, E32, E43, E52, E62)</jats:p>",
+      "doi": "10.1257/aer.20240642",
+      "url": "https://doi.org/10.1257/aer.20240642"
+    },
+    {
+      "title": "Market Opacity and Fragility: Why Liquidity Evaporates When It Is Most Needed",
+      "authors": "Giovanni Cespa, Xavier Vives",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>Lack of market transparency can impair the liquidity provision of nonstandard liquidity suppliers and make liquidity demand increasing in illiquidity. This can yield strategic complementarities and induce multiple equilibria. Then an initial dearth of liquidity may degenerate into a liquidity rout (as in a “flash crash”), and traders faced with the largest cost of trading are those trading more intensely at equilibrium. An increase in order flow transparency and/or in the mass of dealers who are in the market at all times has a positive impact on total welfare. (JEL G12, G14, G41)</jats:p>",
+      "doi": "10.1257/aer.20231613",
+      "url": "https://doi.org/10.1257/aer.20231613"
+    },
+    {
+      "title": "Nobel Lecture: The Past and Future of Innovation: Can Progress Be Sustained?",
+      "authors": "Joel Mokyr",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "",
+      "doi": "10.1257/aer.116.7.2299",
+      "url": "https://doi.org/10.1257/aer.116.7.2299"
+    },
+    {
+      "title": "A Theory of Price Caps on Nonrenewable Resources",
+      "authors": "Simon Johnson, Lukasz Rachel, Catherine Wolfram",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>What is the optimal response of a resource exporter when a price cap is imposed on its main export? This paper develops a dynamic framework incorporating stochastic prices, financial frictions, and market power to study this novel tool of statecraft. With the right design, a price cap can incentivize increased extraction, stabilizing prices in the global market. But the stabilizing effects diminish when there is leakage outside the cap. Consequently, weak enforcement of the policy worsens the trade-off faced by the sanctioning policymaker. We provide a systematic approach to setting and enforcing an optimal cap level in these circumstances. (JEL F12, F14, F51, L71, P28, P33, Q35)</jats:p>",
+      "doi": "10.1257/aer.20250064",
+      "url": "https://doi.org/10.1257/aer.20250064"
+    },
+    {
+      "title": "The Aggregate Costs of Uninsurable Business Risk",
+      "authors": "Corina Boar, Denis Gorea, Virgiliu Midrigan",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>We use firm-level data to document that private businesses experience large fluctuations in their profit shares. These are due to large, fat-tailed, and transitory changes in output that are not fully accompanied by changes in their inputs. We interpret this evidence using a model of entrepreneurial dynamics. Because firms can limit their exposure to risk by operating at a smaller scale, our model predicts large macroeconomic losses from uninsurable business risk, much larger than those stemming from credit constraints. While self-financing allows entrepreneurs to quickly overcome credit constraints, even wealthy entrepreneurs remain considerably exposed to risk. (JEL D33, E02, E44, G32, L25, L26)</jats:p>",
+      "doi": "10.1257/aer.20230849",
+      "url": "https://doi.org/10.1257/aer.20230849"
+    },
+    {
+      "title": "A Welfare Analysis of Policies Impacting Climate Change",
+      "authors": "Robert W. Hahn, Nathaniel Hendren, Robert D. Metcalfe, Ben Sprung-Keyser",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>We study the welfare impacts of 96 climate-related tax and spending policies. We extend and apply the marginal value of public funds (MVPF) framework, most notably providing a new method for incorporating learning-by-doing spillovers. We find subsidies for the production of clean energy (such as wind production tax credits) have higher MVPFs than all other subsidies in our sample, including EV subsidies. Conservation nudges have large MVPFs when targeting regions with dirty grids. Fuel taxes and cap-and-trade policies are highly efficient means of raising revenue. We also construct traditional cost-per-ton estimates and compare and contrast the lessons they provide. (JEL D83, H23, H25, L62, Q42, Q54, Q58)</jats:p>",
+      "doi": "10.1257/aer.20250166",
+      "url": "https://doi.org/10.1257/aer.20250166"
+    },
+    {
+      "title": "Nobel Lecture: The Economics of Creative Destruction",
+      "authors": "Philippe Aghion",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "",
+      "doi": "10.1257/aer.116.7.2324",
+      "url": "https://doi.org/10.1257/aer.116.7.2324"
+    },
+    {
+      "title": "Ideological Alignment and Evidence-Based Policy Adoption",
+      "authors": "Jorge García-Hombrados, Marcel Jansen, Ángel Martínez, Berkay Özcan, Pedro Rey-Biel, Antonio Roldán-Monés",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>The implementation of evidence-based policies hinges on the dissemination of evidence to policymakers, a process influenced by the attributes of the sender. We conducted a nationwide RCT with ideologically opposite think tanks, major newspapers, and a research institution with nonsalient ideology to communicate a nonideological, cost-effective policy to local policymakers. Results show a 65 percent increase in policy adoption when informing institutions align ideologically with policymakers. We compare the impact of think tanks versus media outlets on implementation, finding both equally effective when ideologically aligned. We explore three actions where ideology may influence adoption: information exposure, belief updating and implementation. (JEL C93, D72, D78, D83, I23)</jats:p>",
+      "doi": "10.1257/aer.20240673",
+      "url": "https://doi.org/10.1257/aer.20240673"
+    },
+    {
+      "title": "Understanding High-Wage Firms: Monopoly, Monopsony, and Bargaining Power",
+      "authors": "Horng Chern Wong",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>I study how firm market power and worker bargaining power shape wages and welfare. Using French micro-data, I document patterns linking wages and firm market power that existing models cannot explain. A model in which firms produce vertically differentiated goods and share profits with workers explains those patterns. The model (i) reveals new challenges in estimating monopsony and bargaining power, proposing an alternative approach; (ii) shows that the passthrough of firm-specific shocks to wages depends on the type of shock; (iii) explains how markups shape firm wage premia; and (iv) formalizes how strengthening worker bargaining power affects wages and welfare. (JEL D22, J31, J42, J52, L12, L22)</jats:p>",
+      "doi": "10.1257/aer.20230344",
+      "url": "https://doi.org/10.1257/aer.20230344"
+    },
+    {
+      "title": "The Effect of Omitted Variables on the Sign of Regression Coefficients",
+      "authors": "Matthew A. Masten, Alexandre Poirier",
+      "journal": "American Economic Review",
+      "field": "Economics",
+      "date": "2026-07-01",
+      "abstract": "<jats:p>We show that, depending on how the impact of omitted variables is measured, it can be substantially easier for omitted variables to flip coefficient signs than to drive them to zero. This behavior occurs with “Oster's delta” (Oster 2019a), a widely reported robustness measure. Consequently, any time this measure is large—suggesting omitted variables may be unimportant—a much smaller value reverses the sign of the parameter of interest. We propose a modified measure of robustness to address this concern. We illustrate our results in four empirical applications and two meta-analyses. We implement our methods in the companion Stata module “regsensitivity.” (JEL C18, C21, C52)</jats:p>",
+      "doi": "10.1257/aer.20230242",
+      "url": "https://doi.org/10.1257/aer.20230242"
     }
   ]
 }
